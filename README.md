@@ -111,10 +111,10 @@ ENDG511 Project/
 
 ## Dataset
 
-We train on a binary version of [The Wildfire Dataset](https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset) (Kaggle, El Madafri / Pena), folded down to two classes (`fire` / `nofire`) and resized to 244×244, then augmented with:
+We train on a binary version of [The Wildfire Dataset](https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset) (Kaggle, El Madafri), folded down to two classes (`fire` / `nofire`) and resized to 244×244, then augmented with:
 
-- [Wildfire Smoke Dataset](https://public.roboflow.com/object-detection/wildfire-smoke) (Roboflow) — additional smoke positives.
-- [Forest Fire Images](https://www.kaggle.com/datasets/mohnishsaiprasad/forest-fire-images) (Kaggle, Mohnishsai Prasad) — additional fire positives.
+- [Wildfire Smoke](https://www.kaggle.com/datasets/bhavik002/wildfire-smoke?select=train) (Kaggle, Bhavik002) — additional smoke positives.
+- [Forest Fire and Non-Fire Dataset](https://www.kaggle.com/datasets/amerzishminha/forest-fire-and-non-fire-dataset) (Kaggle, Amerzish Minha) — additional fire positives.
 
 Final folder layout expected by the loader (see [`wildfire_ee_focus/data/data_loader.py`](wildfire_ee_focus/data/data_loader.py)):
 
@@ -362,14 +362,7 @@ A few entry points worth knowing:
 - **Baseline is intentionally a weak comparator.** The "base_model_further" baseline is a single-head GhostNet without EE / focus / saliency / per-class FN penalty — it is meant as a sanity check, not as a tuned production baseline.
 
 ---
-
-## License & acknowledgements
-
-This is coursework for **ENDG 511 (IoT)** at the University of Calgary; not licensed for production use.
-
 Built on top of:
 
 - [PyTorch](https://pytorch.org/) and [`timm`](https://github.com/huggingface/pytorch-image-models) (for `ghostnet_100`).
-- [ONNX Runtime](https://onnxruntime.ai/) (export + INT8 PTQ).
-- [ST Edge AI Cloud](https://stedgeai-dc.st.com/home) (target deployment platform).
-- The Wildfire Dataset, Wildfire Smoke (Roboflow), and Forest Fire Images datasets cited above.
+- The three Kaggle datasets cited in the [Dataset](#dataset) section: [The Wildfire Dataset](https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset), [Wildfire Smoke](https://www.kaggle.com/datasets/bhavik002/wildfire-smoke?select=train), and [Forest Fire and Non-Fire Dataset](https://www.kaggle.com/datasets/amerzishminha/forest-fire-and-non-fire-dataset).
