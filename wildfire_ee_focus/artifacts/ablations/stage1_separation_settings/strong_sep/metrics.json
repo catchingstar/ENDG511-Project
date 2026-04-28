@@ -1,0 +1,36 @@
+{
+  "name": "strong_sep",
+  "phase1_epochs": 12,
+  "phase2_epochs": 12,
+  "phase2_alpha": 0.6,
+  "phase2_fn_penalty": 20.0,
+  "separation_weight": 0.35,
+  "separation_margin": 0.7,
+  "saliency_beta": 0.35,
+  "stable_clear_pfire": 0.4,
+  "stable_fire_pfire": 0.6,
+  "val_loss_final_only": 0.293611827599139,
+  "val_acc_final_only": 0.9060283687943262,
+  "confusion_final_only": [
+    [
+      297,
+      15
+    ],
+    [
+      38,
+      214
+    ]
+  ],
+  "n_samples": 564,
+  "val_acc_glance_only": 0.8705673758865248,
+  "val_acc_band_routing": 0.9273049645390071,
+  "early_exit_rate_band": 0.4397163120567376,
+  "clear_stable_exit_rate": 0.7532051282051282,
+  "fire_stable_deep_rate": 0.8650793650793651,
+  "ambiguous_rate": 0.11170212765957446,
+  "margin_mean": 0.13312784071139833,
+  "margin_std": 1.8382481336593628,
+  "margin_mean_clear": -1.1127055271361501,
+  "margin_mean_fire": 1.6755882009036012,
+  "margin_gap": 2.7882937280397515
+}

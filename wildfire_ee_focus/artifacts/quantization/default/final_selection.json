@@ -1,0 +1,18 @@
+{
+  "source_summary": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\default\\summary.json",
+  "selected_variant": "fp32",
+  "source_model": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\default\\model_fp32.pt",
+  "exported_model": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_quantized.pt",
+  "selection_row": {
+    "variant": "fp32",
+    "top1_acc": 0.9561952440550688,
+    "top5_acc": null,
+    "latency_ms": 20.738270463965698,
+    "model_size_mb": 15.20142650604248,
+    "test_top1_acc": 0.9627367135003054,
+    "test_latency_ms": 19.824995234948297,
+    "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\default\\model_fp32.pt",
+    "n_samples_val": 1598,
+    "n_samples_test": 1637
+  }
+}

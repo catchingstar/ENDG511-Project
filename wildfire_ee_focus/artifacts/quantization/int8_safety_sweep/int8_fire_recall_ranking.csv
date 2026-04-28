@@ -1,0 +1,3 @@
+variant,per_channel,calibration_steps,test_fire_recall,test_fn,test_acc,val_fire_recall,val_fn,val_acc,checkpoint
+onnx_int8_per_channel_true,True,500,0.42287917737789205,449,0.7244960293219304,0.42536327608982827,435,0.7259073842302879,C:\Users\User\Documents\IoT course\IoT project\ENDG511 Project\wildfire_ee_focus\artifacts\quantization\int8_safety_sweep\final_ee_model_pruned_deep_onnx_int8_per_channel_true.onnx
+onnx_int8_per_channel_false,False,500,0.02313624678663239,760,0.5339034819792303,0.023778071334214,739,0.5369211514392991,C:\Users\User\Documents\IoT course\IoT project\ENDG511 Project\wildfire_ee_focus\artifacts\quantization\int8_safety_sweep\final_ee_model_pruned_deep_onnx_int8_per_channel_false.onnx

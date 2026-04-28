@@ -1,0 +1,184 @@
+{
+  "settings": {
+    "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+    "onnx_model": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_pruned_deep.onnx",
+    "run_name": "int8_safety_sweep",
+    "input_size": 128,
+    "batch_size": 8,
+    "max_per_class_calib": 500,
+    "calibration_steps": 500,
+    "per_channel_sweep": [
+      true,
+      false
+    ],
+    "ranking_key": [
+      "-test_fire_recall",
+      "test_fn",
+      "-test_acc"
+    ]
+  },
+  "rows": [
+    {
+      "variant": "onnx_int8_per_channel_true",
+      "per_channel": true,
+      "calibration_steps": 500,
+      "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\int8_safety_sweep\\final_ee_model_pruned_deep_onnx_int8_per_channel_true.onnx",
+      "val_acc": 0.7259073842302879,
+      "test_acc": 0.7244960293219304,
+      "val_fire_recall": 0.42536327608982827,
+      "test_fire_recall": 0.42287917737789205,
+      "val_fn": 435,
+      "test_fn": 449,
+      "val_confusion": [
+        [
+          838,
+          3
+        ],
+        [
+          435,
+          322
+        ]
+      ],
+      "test_confusion": [
+        [
+          857,
+          2
+        ],
+        [
+          449,
+          329
+        ]
+      ]
+    },
+    {
+      "variant": "onnx_int8_per_channel_false",
+      "per_channel": false,
+      "calibration_steps": 500,
+      "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\int8_safety_sweep\\final_ee_model_pruned_deep_onnx_int8_per_channel_false.onnx",
+      "val_acc": 0.5369211514392991,
+      "test_acc": 0.5339034819792303,
+      "val_fire_recall": 0.023778071334214,
+      "test_fire_recall": 0.02313624678663239,
+      "val_fn": 739,
+      "test_fn": 760,
+      "val_confusion": [
+        [
+          840,
+          1
+        ],
+        [
+          739,
+          18
+        ]
+      ],
+      "test_confusion": [
+        [
+          856,
+          3
+        ],
+        [
+          760,
+          18
+        ]
+      ]
+    }
+  ],
+  "ranked": [
+    {
+      "variant": "onnx_int8_per_channel_true",
+      "per_channel": true,
+      "calibration_steps": 500,
+      "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\int8_safety_sweep\\final_ee_model_pruned_deep_onnx_int8_per_channel_true.onnx",
+      "val_acc": 0.7259073842302879,
+      "test_acc": 0.7244960293219304,
+      "val_fire_recall": 0.42536327608982827,
+      "test_fire_recall": 0.42287917737789205,
+      "val_fn": 435,
+      "test_fn": 449,
+      "val_confusion": [
+        [
+          838,
+          3
+        ],
+        [
+          435,
+          322
+        ]
+      ],
+      "test_confusion": [
+        [
+          857,
+          2
+        ],
+        [
+          449,
+          329
+        ]
+      ]
+    },
+    {
+      "variant": "onnx_int8_per_channel_false",
+      "per_channel": false,
+      "calibration_steps": 500,
+      "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\int8_safety_sweep\\final_ee_model_pruned_deep_onnx_int8_per_channel_false.onnx",
+      "val_acc": 0.5369211514392991,
+      "test_acc": 0.5339034819792303,
+      "val_fire_recall": 0.023778071334214,
+      "test_fire_recall": 0.02313624678663239,
+      "val_fn": 739,
+      "test_fn": 760,
+      "val_confusion": [
+        [
+          840,
+          1
+        ],
+        [
+          739,
+          18
+        ]
+      ],
+      "test_confusion": [
+        [
+          856,
+          3
+        ],
+        [
+          760,
+          18
+        ]
+      ]
+    }
+  ],
+  "best": {
+    "variant": "onnx_int8_per_channel_true",
+    "per_channel": true,
+    "calibration_steps": 500,
+    "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\quantization\\int8_safety_sweep\\final_ee_model_pruned_deep_onnx_int8_per_channel_true.onnx",
+    "val_acc": 0.7259073842302879,
+    "test_acc": 0.7244960293219304,
+    "val_fire_recall": 0.42536327608982827,
+    "test_fire_recall": 0.42287917737789205,
+    "val_fn": 435,
+    "test_fn": 449,
+    "val_confusion": [
+      [
+        838,
+        3
+      ],
+      [
+        435,
+        322
+      ]
+    ],
+    "test_confusion": [
+      [
+        857,
+        2
+      ],
+      [
+        449,
+        329
+      ]
+    ]
+  }
+}

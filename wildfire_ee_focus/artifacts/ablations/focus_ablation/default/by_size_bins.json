@@ -1,0 +1,92 @@
+{
+  "glance": {
+    "small": {
+      "acc": 0.9379432624113475,
+      "n": 564,
+      "frac_thresholds": [
+        0.0,
+        0.0
+      ]
+    },
+    "medium": {
+      "acc": 0.0,
+      "n": 0,
+      "frac_thresholds": [
+        0.0,
+        0.0
+      ]
+    },
+    "large": {
+      "acc": 0.0,
+      "n": 0,
+      "frac_thresholds": [
+        0.0,
+        0.0
+      ]
+    },
+    "_meta": {
+      "mode": "glance",
+      "note": "Bins are tertiles of saliency area proxy."
+    }
+  },
+  "standard": {
+    "small": {
+      "acc": 0.979381443298969,
+      "n": 194,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "medium": {
+      "acc": 0.8808290155440415,
+      "n": 193,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "large": {
+      "acc": 0.9830508474576272,
+      "n": 177,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "_meta": {
+      "mode": "standard",
+      "note": "Bins are tertiles of saliency area proxy."
+    }
+  },
+  "focus": {
+    "small": {
+      "acc": 0.979381443298969,
+      "n": 194,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "medium": {
+      "acc": 0.8031088082901554,
+      "n": 193,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "large": {
+      "acc": 0.9717514124293786,
+      "n": 177,
+      "frac_thresholds": [
+        0.0,
+        0.875
+      ]
+    },
+    "_meta": {
+      "mode": "focus",
+      "note": "Bins are tertiles of saliency area proxy."
+    }
+  }
+}

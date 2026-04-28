@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "variant": "final_ee_model_pruned_deep_int8",
+      "val_acc": 0.7327909887359199,
+      "test_acc": 0.7452657299938913,
+      "val_confusion": [
+        [
+          838,
+          3
+        ],
+        [
+          424,
+          333
+        ]
+      ],
+      "test_confusion": [
+        [
+          857,
+          2
+        ],
+        [
+          415,
+          363
+        ]
+      ]
+    }
+  ]
+}

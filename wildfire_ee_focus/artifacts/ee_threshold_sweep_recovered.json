@@ -1,0 +1,2099 @@
+{
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_deep_recovered.pt",
+  "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+  "split": "test",
+  "temperature": 1.0,
+  "pclear_shift": 0.0,
+  "tau_start": 0.3,
+  "tau_stop": 0.9,
+  "tau_step": 0.005,
+  "checkpoint_config": {
+    "input_size": 128,
+    "crop_size": 112,
+    "exit_after_inner_block": 4,
+    "ee_threshold": 0.5,
+    "alpha": 0.3,
+    "phase2_alpha": 0.4,
+    "saliency_beta": 0.35,
+    "fn_penalty": 10.0,
+    "phase2_fn_penalty": 15.0,
+    "phase2_separation_weight": 0.4,
+    "phase2_separation_margin": 0.75,
+    "backbone_lr": 0.0001,
+    "branch_lr": 0.0001,
+    "phase2_glance_adapter_lr": 5e-05,
+    "phase2_deep_branch_lr": 1e-06,
+    "exit_head_type": "dual_pool_mlp",
+    "exit_head_hidden_dim": 256,
+    "continued_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model.pt",
+    "continue_epochs": 10,
+    "deep_path_recovery_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_further.pt",
+    "deep_path_recovery_epochs": 15,
+    "deep_path_recovery_lr": 5e-06,
+    "frozen_for_deep_path_recovery": [
+      "glance_backbone",
+      "exit1",
+      "saliency_head"
+    ]
+  },
+  "checkpoint_calibration": {},
+  "rows": [
+    {
+      "threshold": 0.3,
+      "val_acc": 0.9108124618204032,
+      "exit_rate": 0.6035430665852168,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          761,
+          98
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.305,
+      "val_acc": 0.9114233353695785,
+      "exit_rate": 0.6010995723885155,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          762,
+          97
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.31,
+      "val_acc": 0.9114233353695785,
+      "exit_rate": 0.5974343310934637,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          762,
+          97
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.315,
+      "val_acc": 0.9120342089187539,
+      "exit_rate": 0.5937690897984117,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          763,
+          96
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.32,
+      "val_acc": 0.9144777031154551,
+      "exit_rate": 0.5876603543066585,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          767,
+          92
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.325,
+      "val_acc": 0.9156994502138057,
+      "exit_rate": 0.5821624923640807,
+      "fire_recall": 0.9383033419023136,
+      "confusion": [
+        [
+          769,
+          90
+        ],
+        [
+          48,
+          730
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.33,
+      "val_acc": 0.9150885766646304,
+      "exit_rate": 0.579108124618204,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          769,
+          90
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.335,
+      "val_acc": 0.916310323762981,
+      "exit_rate": 0.5748320097739767,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          771,
+          88
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.34,
+      "val_acc": 0.916310323762981,
+      "exit_rate": 0.5693341478313989,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          771,
+          88
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.345,
+      "val_acc": 0.916310323762981,
+      "exit_rate": 0.5675015271838729,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          771,
+          88
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.35,
+      "val_acc": 0.9175320708613317,
+      "exit_rate": 0.5650580329871716,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          773,
+          86
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.355,
+      "val_acc": 0.9175320708613317,
+      "exit_rate": 0.5626145387904704,
+      "fire_recall": 0.9370179948586118,
+      "confusion": [
+        [
+          773,
+          86
+        ],
+        [
+          49,
+          729
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.36,
+      "val_acc": 0.9193646915088577,
+      "exit_rate": 0.5583384239462431,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          777,
+          82
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.365,
+      "val_acc": 0.9205864386072083,
+      "exit_rate": 0.5552840562003665,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          779,
+          80
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.37,
+      "val_acc": 0.9230299328039095,
+      "exit_rate": 0.5497861942577886,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          783,
+          76
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.375,
+      "val_acc": 0.9236408063530849,
+      "exit_rate": 0.5461209529627367,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          784,
+          75
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.38,
+      "val_acc": 0.9242516799022602,
+      "exit_rate": 0.5436774587660355,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          785,
+          74
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.385,
+      "val_acc": 0.9248625534514355,
+      "exit_rate": 0.5400122174709835,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          786,
+          73
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.39,
+      "val_acc": 0.9248625534514355,
+      "exit_rate": 0.5381795968234575,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          786,
+          73
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.395,
+      "val_acc": 0.9260843005497862,
+      "exit_rate": 0.5357361026267563,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          788,
+          71
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.4,
+      "val_acc": 0.9254734270006109,
+      "exit_rate": 0.5345143555284056,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          788,
+          71
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.405,
+      "val_acc": 0.9260843005497862,
+      "exit_rate": 0.5326817348808797,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          789,
+          70
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.41,
+      "val_acc": 0.9266951740989615,
+      "exit_rate": 0.5308491142333537,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          790,
+          69
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.415,
+      "val_acc": 0.9279169211973122,
+      "exit_rate": 0.5284056200366524,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          792,
+          67
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.42,
+      "val_acc": 0.9303604153940135,
+      "exit_rate": 0.5241295051924252,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          796,
+          63
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.425,
+      "val_acc": 0.931582162492364,
+      "exit_rate": 0.5204642638973732,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          798,
+          61
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.43,
+      "val_acc": 0.9346365302382407,
+      "exit_rate": 0.5149664019547954,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          803,
+          56
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.435,
+      "val_acc": 0.9364691508857667,
+      "exit_rate": 0.5113011606597434,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          806,
+          53
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.44,
+      "val_acc": 0.938912645082468,
+      "exit_rate": 0.5088576664630422,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          810,
+          49
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.445,
+      "val_acc": 0.9395235186316433,
+      "exit_rate": 0.5064141722663409,
+      "fire_recall": 0.9331619537275064,
+      "confusion": [
+        [
+          812,
+          47
+        ],
+        [
+          52,
+          726
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.45,
+      "val_acc": 0.9401343921808186,
+      "exit_rate": 0.5027489309712889,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          814,
+          45
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.455,
+      "val_acc": 0.9431887599266952,
+      "exit_rate": 0.499083689676237,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          819,
+          40
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.46,
+      "val_acc": 0.9456322541233965,
+      "exit_rate": 0.49480757483200977,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          823,
+          36
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.465,
+      "val_acc": 0.9468540012217471,
+      "exit_rate": 0.49297495418448384,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          825,
+          34
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.47,
+      "val_acc": 0.9486866218692731,
+      "exit_rate": 0.48930971288943187,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          828,
+          31
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.475,
+      "val_acc": 0.9499083689676237,
+      "exit_rate": 0.48747709224190594,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          830,
+          29
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.48,
+      "val_acc": 0.9517409896151496,
+      "exit_rate": 0.4844227244960293,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          833,
+          26
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.485,
+      "val_acc": 0.9535736102626756,
+      "exit_rate": 0.48197923029932804,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          836,
+          23
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.49,
+      "val_acc": 0.9578497251069029,
+      "exit_rate": 0.4777031154551008,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          843,
+          16
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.495,
+      "val_acc": 0.9596823457544288,
+      "exit_rate": 0.4746487477092242,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.5,
+      "val_acc": 0.9621258399511301,
+      "exit_rate": 0.46976175931582165,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.505,
+      "val_acc": 0.9621258399511301,
+      "exit_rate": 0.4648747709224191,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          53,
+          725
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.51,
+      "val_acc": 0.9627367135003054,
+      "exit_rate": 0.46182040317654244,
+      "fire_recall": 0.9331619537275064,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          52,
+          726
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.515,
+      "val_acc": 0.9633475870494808,
+      "exit_rate": 0.45876603543066585,
+      "fire_recall": 0.9344473007712082,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          51,
+          727
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.52,
+      "val_acc": 0.9639584605986561,
+      "exit_rate": 0.4575442883323152,
+      "fire_recall": 0.9357326478149101,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          50,
+          728
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.525,
+      "val_acc": 0.9657910812461821,
+      "exit_rate": 0.4526572999389126,
+      "fire_recall": 0.9395886889460154,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          47,
+          731
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.53,
+      "val_acc": 0.9670128283445327,
+      "exit_rate": 0.4508246792913867,
+      "fire_recall": 0.9421593830334191,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          45,
+          733
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.535,
+      "val_acc": 0.9670128283445327,
+      "exit_rate": 0.4453268173488088,
+      "fire_recall": 0.9421593830334191,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          45,
+          733
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.54,
+      "val_acc": 0.9682345754428833,
+      "exit_rate": 0.4422724496029322,
+      "fire_recall": 0.9447300771208226,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          43,
+          735
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.545,
+      "val_acc": 0.9688454489920586,
+      "exit_rate": 0.437996334758705,
+      "fire_recall": 0.9460154241645244,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          42,
+          736
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.55,
+      "val_acc": 0.9688454489920586,
+      "exit_rate": 0.434331093463653,
+      "fire_recall": 0.9473007712082262,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          41,
+          737
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.555,
+      "val_acc": 0.9688454489920586,
+      "exit_rate": 0.4306658521686011,
+      "fire_recall": 0.9473007712082262,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          41,
+          737
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.56,
+      "val_acc": 0.9688454489920586,
+      "exit_rate": 0.42944410507025044,
+      "fire_recall": 0.9473007712082262,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          41,
+          737
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.565,
+      "val_acc": 0.9694563225412339,
+      "exit_rate": 0.42638973732437385,
+      "fire_recall": 0.9485861182519281,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          40,
+          738
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.57,
+      "val_acc": 0.9700671960904093,
+      "exit_rate": 0.42272449602932194,
+      "fire_recall": 0.9498714652956298,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          39,
+          739
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.575,
+      "val_acc": 0.9706780696395846,
+      "exit_rate": 0.41722663408674404,
+      "fire_recall": 0.9511568123393316,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          38,
+          740
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.58,
+      "val_acc": 0.9706780696395846,
+      "exit_rate": 0.41356139279169213,
+      "fire_recall": 0.9524421593830334,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          37,
+          741
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.585,
+      "val_acc": 0.9706780696395846,
+      "exit_rate": 0.41172877214416614,
+      "fire_recall": 0.9524421593830334,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          37,
+          741
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.59,
+      "val_acc": 0.9718998167379352,
+      "exit_rate": 0.405620036652413,
+      "fire_recall": 0.9550128534704371,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          35,
+          743
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.595,
+      "val_acc": 0.9731215638362859,
+      "exit_rate": 0.4001221747098351,
+      "fire_recall": 0.9575835475578406,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          33,
+          745
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.6,
+      "val_acc": 0.9737324373854612,
+      "exit_rate": 0.39584605986560784,
+      "fire_recall": 0.9588688946015425,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          32,
+          746
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.605,
+      "val_acc": 0.9737324373854612,
+      "exit_rate": 0.3921808185705559,
+      "fire_recall": 0.9588688946015425,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          32,
+          746
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.61,
+      "val_acc": 0.9737324373854612,
+      "exit_rate": 0.386682956627978,
+      "fire_recall": 0.9588688946015425,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          32,
+          746
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.615,
+      "val_acc": 0.9737324373854612,
+      "exit_rate": 0.3842394624312767,
+      "fire_recall": 0.9588688946015425,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          32,
+          746
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.62,
+      "val_acc": 0.9731215638362859,
+      "exit_rate": 0.3805742211362248,
+      "fire_recall": 0.9588688946015425,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          32,
+          746
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.625,
+      "val_acc": 0.9743433109346366,
+      "exit_rate": 0.3775198533903482,
+      "fire_recall": 0.961439588688946,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          30,
+          748
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.63,
+      "val_acc": 0.9749541844838119,
+      "exit_rate": 0.37263286499694565,
+      "fire_recall": 0.9627249357326478,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          29,
+          749
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.635,
+      "val_acc": 0.9749541844838119,
+      "exit_rate": 0.369578497251069,
+      "fire_recall": 0.9627249357326478,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          29,
+          749
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.64,
+      "val_acc": 0.9755650580329872,
+      "exit_rate": 0.36346976175931583,
+      "fire_recall": 0.9640102827763496,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          28,
+          750
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.645,
+      "val_acc": 0.9755650580329872,
+      "exit_rate": 0.3604153940134392,
+      "fire_recall": 0.9640102827763496,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          28,
+          750
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.65,
+      "val_acc": 0.9755650580329872,
+      "exit_rate": 0.35797189981673794,
+      "fire_recall": 0.9640102827763496,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          28,
+          750
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.655,
+      "val_acc": 0.9755650580329872,
+      "exit_rate": 0.3536957849725107,
+      "fire_recall": 0.9640102827763496,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          28,
+          750
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.66,
+      "val_acc": 0.9755650580329872,
+      "exit_rate": 0.34941967012828345,
+      "fire_recall": 0.9640102827763496,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          28,
+          750
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.665,
+      "val_acc": 0.9761759315821625,
+      "exit_rate": 0.3445326817348809,
+      "fire_recall": 0.9652956298200515,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          27,
+          751
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.67,
+      "val_acc": 0.9761759315821625,
+      "exit_rate": 0.34025656689065364,
+      "fire_recall": 0.9652956298200515,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          27,
+          751
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.675,
+      "val_acc": 0.9761759315821625,
+      "exit_rate": 0.3359804520464264,
+      "fire_recall": 0.9652956298200515,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          27,
+          751
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.68,
+      "val_acc": 0.9761759315821625,
+      "exit_rate": 0.32926084300549785,
+      "fire_recall": 0.9652956298200515,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          27,
+          751
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.685,
+      "val_acc": 0.9761759315821625,
+      "exit_rate": 0.32559560171044594,
+      "fire_recall": 0.9652956298200515,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          27,
+          751
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.69,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.32070861331704337,
+      "fire_recall": 0.967866323907455,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          25,
+          753
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.695,
+      "val_acc": 0.9767868051313379,
+      "exit_rate": 0.31093463653023823,
+      "fire_recall": 0.967866323907455,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          25,
+          753
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.7,
+      "val_acc": 0.9767868051313379,
+      "exit_rate": 0.30788026878436164,
+      "fire_recall": 0.967866323907455,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          25,
+          753
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.705,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.3029932803909591,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.71,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.29871716554673183,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.715,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.29016493585827735,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.72,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2871105681124007,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.725,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2840562003665241,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.73,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2797800855222969,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.735,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.274282223579719,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.74,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.27000610873549175,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.745,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2638973732437385,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.75,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2596212583995113,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.755,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2547342700061087,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.76,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2480146609651802,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.765,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.24251679902260231,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.77,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.23457544288332316,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.775,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.23213194868662188,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.78,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.22541233964569335,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.785,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.21991447770311545,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.79,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2125839951130116,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.795,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2064752596212584,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.8,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2034208918753818,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.805,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.2003665241295052,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.81,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.19670128283445326,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.815,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.18998167379352474,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.82,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.1795968234575443,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.825,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.17226634086744044,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.83,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.1649358582773366,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.835,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.1588271227855834,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.84,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.15027489309712888,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.845,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.144777031154551,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.85,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.1356139279169212,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.855,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.13072693952351863,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.86,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.12034208918753818,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.865,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.11240073304825901,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.87,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.10445937690897984,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.875,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.09773976786805132,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.88,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.09040928527794746,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.885,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.08491142333536958,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.89,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.07819181429444105,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.895,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.07330482590103848,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.9,
+      "val_acc": 0.9773976786805131,
+      "exit_rate": 0.06841783750763591,
+      "fire_recall": 0.9691516709511568,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          24,
+          754
+        ]
+      ],
+      "n_samples": 1637
+    }
+  ]
+}

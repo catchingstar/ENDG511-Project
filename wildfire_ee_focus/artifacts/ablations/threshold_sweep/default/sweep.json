@@ -1,0 +1,213 @@
+{
+  "selection_split": "val",
+  "report_split": "test",
+  "selection_rule": "max val_acc, then max exit_rate, then lower threshold",
+  "thresholds": [
+    {
+      "val_acc": 0.9361702127659575,
+      "exit_rate": 0.6773049645390071,
+      "mean_latency_ms": 23.000599468537235,
+      "confusion": [
+        [
+          288,
+          24
+        ],
+        [
+          12,
+          240
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.1
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.5921985815602837,
+      "mean_latency_ms": 23.890649112901677,
+      "confusion": [
+        [
+          290,
+          22
+        ],
+        [
+          18,
+          234
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.3
+    },
+    {
+      "val_acc": 0.9361702127659575,
+      "exit_rate": 0.5301418439716312,
+      "mean_latency_ms": 24.618690424550866,
+      "confusion": [
+        [
+          301,
+          11
+        ],
+        [
+          25,
+          227
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.5
+    },
+    {
+      "val_acc": 0.9326241134751773,
+      "exit_rate": 0.4450354609929078,
+      "mean_latency_ms": 26.443345391407036,
+      "confusion": [
+        [
+          298,
+          14
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.7
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.3776595744680851,
+      "mean_latency_ms": 27.296026597081863,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.8
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.29609929078014185,
+      "mean_latency_ms": 28.182609752315948,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.9
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.26773049645390073,
+      "mean_latency_ms": 28.97681808511971,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.92
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.2127659574468085,
+      "mean_latency_ms": 29.462708333252884,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.95
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.10815602836879433,
+      "mean_latency_ms": 31.950381916682634,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.98
+    },
+    {
+      "val_acc": 0.9290780141843972,
+      "exit_rate": 0.06382978723404255,
+      "mean_latency_ms": 32.7305441494397,
+      "confusion": [
+        [
+          296,
+          16
+        ],
+        [
+          24,
+          228
+        ]
+      ],
+      "n_samples": 564,
+      "threshold": 0.99
+    }
+  ],
+  "selected_threshold": 0.1,
+  "selected_val": {
+    "val_acc": 0.9361702127659575,
+    "exit_rate": 0.6773049645390071,
+    "mean_latency_ms": 23.000599468537235,
+    "confusion": [
+      [
+        288,
+        24
+      ],
+      [
+        12,
+        240
+      ]
+    ],
+    "n_samples": 564,
+    "threshold": 0.1
+  },
+  "selected_test": {
+    "val_acc": 0.9269776876267748,
+    "exit_rate": 0.6835699797160243,
+    "mean_latency_ms": 21.95500750467748,
+    "confusion": [
+      [
+        259,
+        25
+      ],
+      [
+        11,
+        198
+      ]
+    ],
+    "n_samples": 493,
+    "threshold": 0.1
+  },
+  "checkpoint": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\joint_vs_sequential\\joint\\model.pt"
+}

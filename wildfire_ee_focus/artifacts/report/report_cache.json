@@ -1,0 +1,3391 @@
+{
+  "meta": {
+    "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+    "checkpoint": null,
+    "ee_threshold_default": 0.7,
+    "gflops_glance_exit": null,
+    "gflops_deep_path": null,
+    "stage1_neutral_prob_histogram": {
+      "n": 402,
+      "bins": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        13,
+        47,
+        59,
+        64,
+        78,
+        62,
+        34,
+        22,
+        10,
+        6,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bin_edges": [
+        0.0,
+        0.025,
+        0.05,
+        0.07500000000000001,
+        0.1,
+        0.125,
+        0.15000000000000002,
+        0.17500000000000002,
+        0.2,
+        0.225,
+        0.25,
+        0.275,
+        0.30000000000000004,
+        0.325,
+        0.35000000000000003,
+        0.375,
+        0.4,
+        0.42500000000000004,
+        0.45,
+        0.47500000000000003,
+        0.5,
+        0.525,
+        0.55,
+        0.5750000000000001,
+        0.6000000000000001,
+        0.625,
+        0.65,
+        0.675,
+        0.7000000000000001,
+        0.7250000000000001,
+        0.75,
+        0.775,
+        0.8,
+        0.8250000000000001,
+        0.8500000000000001,
+        0.875,
+        0.9,
+        0.925,
+        0.9500000000000001,
+        0.9750000000000001,
+        1.0
+      ],
+      "percentiles": {
+        "p50": 0.5536128580570221,
+        "p90": 0.6228588819503784,
+        "p95": 0.6453074991703033,
+        "p99": 0.6834772419929505,
+        "min": 0.43941187858581543,
+        "max": 0.7500604391098022,
+        "mean": 0.5549574645597544
+      }
+    }
+  },
+  "threshold_sweep": [
+    {
+      "val_acc": 0.5845771144278606,
+      "exit_rate": 0.8383084577114428,
+      "mean_latency_ms": 20.87426194165305,
+      "confusion": [
+        [
+          228,
+          18
+        ],
+        [
+          149,
+          7
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.5
+    },
+    {
+      "val_acc": 0.5870646766169154,
+      "exit_rate": 0.7164179104477612,
+      "mean_latency_ms": 22.03957139154136,
+      "confusion": [
+        [
+          221,
+          25
+        ],
+        [
+          141,
+          15
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.52
+    },
+    {
+      "val_acc": 0.5696517412935324,
+      "exit_rate": 0.5945273631840796,
+      "mean_latency_ms": 24.91860622013062,
+      "confusion": [
+        [
+          211,
+          35
+        ],
+        [
+          138,
+          18
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.541
+    },
+    {
+      "val_acc": 0.5671641791044776,
+      "exit_rate": 0.4502487562189055,
+      "mean_latency_ms": 31.119660448586448,
+      "confusion": [
+        [
+          201,
+          45
+        ],
+        [
+          129,
+          27
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.561
+    },
+    {
+      "val_acc": 0.5497512437810945,
+      "exit_rate": 0.291044776119403,
+      "mean_latency_ms": 32.810284079496164,
+      "confusion": [
+        [
+          183,
+          63
+        ],
+        [
+          118,
+          38
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.582
+    },
+    {
+      "val_acc": 0.5671641791044776,
+      "exit_rate": 0.18407960199004975,
+      "mean_latency_ms": 34.69441617061199,
+      "confusion": [
+        [
+          177,
+          69
+        ],
+        [
+          105,
+          51
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.602
+    },
+    {
+      "val_acc": 0.554726368159204,
+      "exit_rate": 0.09950248756218906,
+      "mean_latency_ms": 35.19253034795639,
+      "confusion": [
+        [
+          168,
+          78
+        ],
+        [
+          101,
+          55
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.623
+    },
+    {
+      "val_acc": 0.554726368159204,
+      "exit_rate": 0.05223880597014925,
+      "mean_latency_ms": 36.77738109468575,
+      "confusion": [
+        [
+          165,
+          81
+        ],
+        [
+          98,
+          58
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.643
+    },
+    {
+      "val_acc": 0.5522388059701493,
+      "exit_rate": 0.03482587064676617,
+      "mean_latency_ms": 38.15202238773742,
+      "confusion": [
+        [
+          163,
+          83
+        ],
+        [
+          97,
+          59
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.663
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.009950248756218905,
+      "mean_latency_ms": 36.50624253708911,
+      "confusion": [
+        [
+          160,
+          86
+        ],
+        [
+          97,
+          59
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.684
+    },
+    {
+      "val_acc": 0.5472636815920398,
+      "exit_rate": 0.0024875621890547263,
+      "mean_latency_ms": 37.90355522379011,
+      "confusion": [
+        [
+          160,
+          86
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.704
+    },
+    {
+      "val_acc": 0.5472636815920398,
+      "exit_rate": 0.0024875621890547263,
+      "mean_latency_ms": 37.96275895446845,
+      "confusion": [
+        [
+          160,
+          86
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.725
+    },
+    {
+      "val_acc": 0.5472636815920398,
+      "exit_rate": 0.0024875621890547263,
+      "mean_latency_ms": 35.79148980201018,
+      "confusion": [
+        [
+          160,
+          86
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.745
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 37.061950746131366,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.765
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 37.996319402356754,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.786
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 35.92540422933459,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.806
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 36.515756715952065,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.827
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 34.92341094939339,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.847
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 34.25159427903208,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.867
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 36.99507935546612,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.888
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 39.089465920699865,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.908
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 36.782133830705455,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.929
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 34.77307189060769,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.949
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 35.686245771352,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.97
+    },
+    {
+      "val_acc": 0.5447761194029851,
+      "exit_rate": 0.0,
+      "mean_latency_ms": 33.95934179016917,
+      "confusion": [
+        [
+          159,
+          87
+        ],
+        [
+          96,
+          60
+        ]
+      ],
+      "n_samples": 402,
+      "threshold": 0.99
+    }
+  ],
+  "vram_mib": {
+    "baseline_ghostnet_forward": 46.06396484375,
+    "ee_stage1_early": 29.9501953125,
+    "ee_stage2_deep": 29.9501953125
+  },
+  "exit_histogram_fine_class": {
+    "Normal": {
+      "stage1": 2,
+      "stage2": 242
+    },
+    "Smoke": {
+      "stage1": 0,
+      "stage2": 0
+    },
+    "Fire": {
+      "stage1": 0,
+      "stage2": 156
+    }
+  },
+  "per_sample_gflops": [
+    {
+      "idx": 0,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\18763523793_d0339aed90_o.jpg"
+    },
+    {
+      "idx": 1,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\20680295374_7af01a40b6_o.jpg"
+    },
+    {
+      "idx": 2,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\21195748828_52755e4eb7_o.jpg"
+    },
+    {
+      "idx": 3,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\23850021011_1c39edaffb_o.jpg"
+    },
+    {
+      "idx": 4,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\26131738158_9595576836_o.jpg"
+    },
+    {
+      "idx": 5,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\27357310139_1aa286af73_o.jpg"
+    },
+    {
+      "idx": 6,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\27951228333_d195406d98_o.jpg"
+    },
+    {
+      "idx": 7,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\27951228903_df9a031148_o.jpg"
+    },
+    {
+      "idx": 8,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\27968020276_915a11d5ef_o.jpg"
+    },
+    {
+      "idx": 9,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28244826524_f2f1909211_o.jpg"
+    },
+    {
+      "idx": 10,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28431975097_210058802f_o.jpg"
+    },
+    {
+      "idx": 11,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28650836400_8fd7854e19_o.jpg"
+    },
+    {
+      "idx": 12,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28771750323_d002dec112_o.jpg"
+    },
+    {
+      "idx": 13,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28786223031_f480e91d11_o.jpg"
+    },
+    {
+      "idx": 14,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\28869050520_4f6649de0a_o.jpg"
+    },
+    {
+      "idx": 15,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29045955545_4cbe9bf50d_o.jpg"
+    },
+    {
+      "idx": 16,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29082529537_76a8cbfeb9_o.jpg"
+    },
+    {
+      "idx": 17,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29123278686_3794e7918b_o.jpg"
+    },
+    {
+      "idx": 18,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29156511585_e3cd72c63a_o.jpg"
+    },
+    {
+      "idx": 19,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29484713852_668e6a6068_o.jpg"
+    },
+    {
+      "idx": 20,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29594596895_8d542ee28d_o.jpg"
+    },
+    {
+      "idx": 21,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\29738311161_c22e3fd128_o.jpg"
+    },
+    {
+      "idx": 22,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\30146884408_10b26512a0_o.jpg"
+    },
+    {
+      "idx": 23,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\32923777403_47a764ebc4_o.jpg"
+    },
+    {
+      "idx": 24,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\33154271822_acbe8476ac_o.jpg"
+    },
+    {
+      "idx": 25,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\33607854041_a4e27ee5e2_o.jpg"
+    },
+    {
+      "idx": 26,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\33737011085_d882834aec_o.jpg"
+    },
+    {
+      "idx": 27,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\33829424831_730239b215_o.jpg"
+    },
+    {
+      "idx": 28,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34025004042_0c4322144d_o.jpg"
+    },
+    {
+      "idx": 29,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34182403045_1f2d6e969e_o.jpg"
+    },
+    {
+      "idx": 30,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34182403805_077d30ccce_o.jpg"
+    },
+    {
+      "idx": 31,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34549848670_edabcdedc0_o.jpg"
+    },
+    {
+      "idx": 32,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34791620602_755b61ce4e_o.jpg"
+    },
+    {
+      "idx": 33,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\34988213313_a37f44c515_o.jpg"
+    },
+    {
+      "idx": 34,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35531866243_e850450442_o.jpg"
+    },
+    {
+      "idx": 35,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35531876743_9c1021daa1_o.jpg"
+    },
+    {
+      "idx": 36,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35531877963_e66be9d474_o.jpg"
+    },
+    {
+      "idx": 37,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35531883543_92244425d5_o.jpg"
+    },
+    {
+      "idx": 38,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35758154266_3dd36daefb_o.jpg"
+    },
+    {
+      "idx": 39,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35799377385_0047a735f9_o.jpg"
+    },
+    {
+      "idx": 40,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35943844810_b5cec4fa84_o.jpg"
+    },
+    {
+      "idx": 41,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\35944034580_05a1fdde39_o.jpg"
+    },
+    {
+      "idx": 42,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36171931372_8f5deb26bb_o.jpg"
+    },
+    {
+      "idx": 43,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36171953672_0761109838_o.jpg"
+    },
+    {
+      "idx": 44,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36204006131_b30b633537_o.jpg"
+    },
+    {
+      "idx": 45,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36204018321_613b22ee38_o.jpg"
+    },
+    {
+      "idx": 46,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36296149066_8c2669234e_o.jpg"
+    },
+    {
+      "idx": 47,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36340632405_e86618c319_o.jpg"
+    },
+    {
+      "idx": 48,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36340902915_e6f70366c0_o.jpg"
+    },
+    {
+      "idx": 49,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36702521473_7dcc998a5b_o.jpg"
+    },
+    {
+      "idx": 50,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36702523023_6014851db0_o.jpg"
+    },
+    {
+      "idx": 51,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\36870207113_dcafb4635e_o.jpg"
+    },
+    {
+      "idx": 52,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\37116028300_a31f3f47b9_o.jpg"
+    },
+    {
+      "idx": 53,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\37239486210_bd95da0d3a_o.jpg"
+    },
+    {
+      "idx": 54,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\37342493112_344558db60_o.jpg"
+    },
+    {
+      "idx": 55,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\37372307341_5be19a7d42_o.jpg"
+    },
+    {
+      "idx": 56,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\40001728314_0c311f5452_o.jpg"
+    },
+    {
+      "idx": 57,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\40960262965_6cb26d3f45_o.jpg"
+    },
+    {
+      "idx": 58,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\41491612300_aa77063421_o.jpg"
+    },
+    {
+      "idx": 59,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\42499573694_502b93b6b1_o.jpg"
+    },
+    {
+      "idx": 60,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\42501440020_3902ae82f3_o.jpg"
+    },
+    {
+      "idx": 61,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\43251226872_38a5ef9ddc_o.jpg"
+    },
+    {
+      "idx": 62,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\43251641422_2302157036_o.jpg"
+    },
+    {
+      "idx": 63,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\44019993861_da947700c1_o.jpg"
+    },
+    {
+      "idx": 64,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\44157780801_75cfd1055d_o.jpg"
+    },
+    {
+      "idx": 65,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\44629828412_0857dfe2f3_o.jpg"
+    },
+    {
+      "idx": 66,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\44918084214_6d2dbae389_o.jpg"
+    },
+    {
+      "idx": 67,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\45016005432_b404433887_o.jpg"
+    },
+    {
+      "idx": 68,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\45059105205_40a0bcda37_o.jpg"
+    },
+    {
+      "idx": 69,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\45923178512_84cdc058d5_o.jpg"
+    },
+    {
+      "idx": 70,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\46038334295_6b53b5198e_o.jpg"
+    },
+    {
+      "idx": 71,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\48531300051_f51458c359_o.jpg"
+    },
+    {
+      "idx": 72,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\49895176857_7a63e63e0c_o.jpg"
+    },
+    {
+      "idx": 73,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50163832927_930c00e6f3_o.jpg"
+    },
+    {
+      "idx": 74,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50185290946_b31b086262_o.jpg"
+    },
+    {
+      "idx": 75,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50230071932_71e567c7de_o.jpg"
+    },
+    {
+      "idx": 76,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50240969486_68848f66e4_o.jpg"
+    },
+    {
+      "idx": 77,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50246462557_3f08d50cfd_o.jpg"
+    },
+    {
+      "idx": 78,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50275567657_d37d058420_o.jpg"
+    },
+    {
+      "idx": 79,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50295006206_a6250175c7_o.jpg"
+    },
+    {
+      "idx": 80,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50295162522_e4539874a4_o.jpg"
+    },
+    {
+      "idx": 81,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50320255108_cb3c32f87c_o.jpg"
+    },
+    {
+      "idx": 82,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50323627386_af76996942_o.jpg"
+    },
+    {
+      "idx": 83,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50323805432_46208bd7a1_o.jpg"
+    },
+    {
+      "idx": 84,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50379891208_380548b16f_o.jpg"
+    },
+    {
+      "idx": 85,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50380768992_7f5ef90a0c_o.jpg"
+    },
+    {
+      "idx": 86,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50380847122_63f8f557d4_o.jpg"
+    },
+    {
+      "idx": 87,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50408551433_4d1b52293d_o.jpg"
+    },
+    {
+      "idx": 88,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\50747827342_6e6ccbcda6_o.jpg"
+    },
+    {
+      "idx": 89,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51192742966_2479c412ab_o.jpg"
+    },
+    {
+      "idx": 90,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51192954143_69e5e8f03f_o.jpg"
+    },
+    {
+      "idx": 91,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51235316715_548a38edb1_o.jpg"
+    },
+    {
+      "idx": 92,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51353452644_edfda661c6_o.jpg"
+    },
+    {
+      "idx": 93,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51685361523_6215c6cded_o.jpg"
+    },
+    {
+      "idx": 94,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51685794509_88fb89007a_o.jpg"
+    },
+    {
+      "idx": 95,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51785682356_915e39aa55_o.jpg"
+    },
+    {
+      "idx": 96,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51786302099_fd798c493c_o.jpg"
+    },
+    {
+      "idx": 97,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\51882466649_9e4967621c_o.jpg"
+    },
+    {
+      "idx": 98,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52000864706_bc5eca4fb3_o.jpg"
+    },
+    {
+      "idx": 99,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52020776860_b4a4b0341e_o.jpg"
+    },
+    {
+      "idx": 100,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52021778036_4bfdc751da_o.jpg"
+    },
+    {
+      "idx": 101,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52214758010_97f080bc0c_o.png"
+    },
+    {
+      "idx": 102,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52229215461_34c48da734_o.jpg"
+    },
+    {
+      "idx": 103,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52232542289_cbe2cab635_o.jpg"
+    },
+    {
+      "idx": 104,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52232764550_4680f41585_o.jpg"
+    },
+    {
+      "idx": 105,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52289825117_30661e5573_o.jpg"
+    },
+    {
+      "idx": 106,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52290533093_52cfcb67d3_o.jpg"
+    },
+    {
+      "idx": 107,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52291286714_963b4d980d_o.jpg"
+    },
+    {
+      "idx": 108,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52292032847_11ca7d4982_o.png"
+    },
+    {
+      "idx": 109,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293015538_063ef52f3f_o.jpg"
+    },
+    {
+      "idx": 110,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293031038_2905417b0a_o.jpg"
+    },
+    {
+      "idx": 111,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293032111_a18e081f54_o.jpg"
+    },
+    {
+      "idx": 112,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293279869_3651e9f929_o.jpg"
+    },
+    {
+      "idx": 113,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293280089_14d675cc6e_o.jpg"
+    },
+    {
+      "idx": 114,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52293501960_e8a2a87063_o.jpg"
+    },
+    {
+      "idx": 115,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52294130572_46e1f6c276_o.jpg"
+    },
+    {
+      "idx": 116,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52295603790_d2d6a165fc_o.png"
+    },
+    {
+      "idx": 117,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52297291876_e27e1488dd_o.jpg"
+    },
+    {
+      "idx": 118,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52353720724_413222dcdd_o.jpg"
+    },
+    {
+      "idx": 119,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52368156431_c01ee93f79_o.jpg"
+    },
+    {
+      "idx": 120,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52368401438_f476ca2927_o.jpg"
+    },
+    {
+      "idx": 121,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52437107126_8c5b4a2139_o.jpg"
+    },
+    {
+      "idx": 122,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52465403458_463db11ee6_o.jpg"
+    },
+    {
+      "idx": 123,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52465478514_e0dd0f619c_o.png"
+    },
+    {
+      "idx": 124,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52465479914_82f7f4291a_o.jpg"
+    },
+    {
+      "idx": 125,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52465669997_3a13c3a355_o.jpg"
+    },
+    {
+      "idx": 126,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52465956472_eed7b21ec2_o.jpg"
+    },
+    {
+      "idx": 127,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52466170271_0139e89cd7_o.jpg"
+    },
+    {
+      "idx": 128,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52466454601_c17c6a555b_o.jpg"
+    },
+    {
+      "idx": 129,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52466734849_ea039a2439_o.jpg"
+    },
+    {
+      "idx": 130,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52467007008_a54c5e87a1_o.jpg"
+    },
+    {
+      "idx": 131,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52527681592_3025cd22b4_o.jpg"
+    },
+    {
+      "idx": 132,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52528146546_9b9f776baa_o.jpg"
+    },
+    {
+      "idx": 133,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52530432059_2cc2463815_o.jpg"
+    },
+    {
+      "idx": 134,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52530774058_9013c7e1a3_o.jpg"
+    },
+    {
+      "idx": 135,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52560549522_ef63e06d7d_o.jpg"
+    },
+    {
+      "idx": 136,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52572946777_c7781cd948_o.jpg"
+    },
+    {
+      "idx": 137,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52573862015_36569215e8_o.jpg"
+    },
+    {
+      "idx": 138,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52573921790_385d551b60_o.jpg"
+    },
+    {
+      "idx": 139,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\52884347703_0f8daabf60_o.jpg"
+    },
+    {
+      "idx": 140,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\53096185649_fa16e50d51_o.jpg"
+    },
+    {
+      "idx": 141,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\53106003080_c748b5a9df_o.jpg"
+    },
+    {
+      "idx": 142,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\53133335210_a5f8bd5f43_o.jpg"
+    },
+    {
+      "idx": 143,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\8469662796_2ef60dcdb1_o.jpg"
+    },
+    {
+      "idx": 144,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9570762133_a7747aeeb1_o.jpg"
+    },
+    {
+      "idx": 145,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9570765937_c3e7b93166_o.jpg"
+    },
+    {
+      "idx": 146,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9570768155_9da2cfe6f4_o.jpg"
+    },
+    {
+      "idx": 147,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9598069973_cb881cb517_o.jpg"
+    },
+    {
+      "idx": 148,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9598243387_236a82f77e_o.jpg"
+    },
+    {
+      "idx": 149,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\9605221505_ab86c8f4ca_o.jpg"
+    },
+    {
+      "idx": 150,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\dave-hoefler-nyhI63n7vpQ-unsplash.jpg"
+    },
+    {
+      "idx": 151,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\egor-vikhrev--E6jqIGzgOY-unsplash.jpg"
+    },
+    {
+      "idx": 152,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\felix-bacher-vdQfgQohWOY-unsplash.jpg"
+    },
+    {
+      "idx": 153,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\kym-mackinnon-6D-j-YOUtt8-unsplash.jpg"
+    },
+    {
+      "idx": 154,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\malachi-brooks--HVh7BRp3ls-unsplash.jpg"
+    },
+    {
+      "idx": 155,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Fire",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\matt-palmer-zCwDV_Al0mM-unsplash.jpg"
+    },
+    {
+      "idx": 156,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\20662591215_043496dda3_o.jpg"
+    },
+    {
+      "idx": 157,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\20936712539_dc5a8e8230_o.jpg"
+    },
+    {
+      "idx": 158,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\23564695749_0c2947dc4c_o.jpg"
+    },
+    {
+      "idx": 159,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\23907524626_fe34fb151b_o.jpg"
+    },
+    {
+      "idx": 160,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\24498327384_2f23658558_o.jpg"
+    },
+    {
+      "idx": 161,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\27330855823_f1bf11e62d_o.jpg"
+    },
+    {
+      "idx": 162,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\29220250437_04a7fd787a_o.jpg"
+    },
+    {
+      "idx": 163,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\30831368247_d7a64725ef_o.jpg"
+    },
+    {
+      "idx": 164,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\31459091543_47716d7802_o.jpg"
+    },
+    {
+      "idx": 165,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\49200707272_23fddfdc1e_o.jpg"
+    },
+    {
+      "idx": 166,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52232750860_e529e68110_o.jpg"
+    },
+    {
+      "idx": 167,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52357656347_4005a65d23_o.jpg"
+    },
+    {
+      "idx": 168,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52358607886_95dc5cffea_o.jpg"
+    },
+    {
+      "idx": 169,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52358619301_64e860466a_o.jpg"
+    },
+    {
+      "idx": 170,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52451079237_0161e76a9c_o.jpg"
+    },
+    {
+      "idx": 171,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52451973135_caec94d753_o.jpg"
+    },
+    {
+      "idx": 172,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52452053220_fa3f6fc2c9_o.jpg"
+    },
+    {
+      "idx": 173,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\52465688917_4b1e5967ef_o.jpg"
+    },
+    {
+      "idx": 174,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\8468567497_c8d6b8e464_o.jpg"
+    },
+    {
+      "idx": 175,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\aaron-burden--gqM0N3o0R8-unsplash.jpg"
+    },
+    {
+      "idx": 176,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\aaron-burden-oWyzKTEOCZg-unsplash.jpg"
+    },
+    {
+      "idx": 177,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\adrien-brun-tNvHwGRrnaU-unsplash.jpg"
+    },
+    {
+      "idx": 178,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\alejandro-gonzalez-se-zFGkun4Y-unsplash.jpg"
+    },
+    {
+      "idx": 179,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ales-krivec-bB_ndHf9W9s-unsplash.jpg"
+    },
+    {
+      "idx": 180,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\alex-trajilovic-4s6slHgL1s8-unsplash.jpg"
+    },
+    {
+      "idx": 181,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\andreas-kretschmer-EA4OispAgrk-unsplash.jpg"
+    },
+    {
+      "idx": 182,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\andrew-ridley-gCE0LHERISE-unsplash.jpg"
+    },
+    {
+      "idx": 183,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\angel-barnes-p54UP0KvMGw-unsplash.jpg"
+    },
+    {
+      "idx": 184,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\anuj-yadav-dZNcDAC8ZtM-unsplash.jpg"
+    },
+    {
+      "idx": 185,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\artem-sapegin-ySnXFQ98qrE-unsplash.jpg"
+    },
+    {
+      "idx": 186,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ashton-morris-cEn0ztKTjes-unsplash.jpg"
+    },
+    {
+      "idx": 187,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\balazs-busznyak-B-LtJoWUJCc-unsplash.jpg"
+    },
+    {
+      "idx": 188,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\balazs-busznyak-U3teH1-XzKQ-unsplash.jpg"
+    },
+    {
+      "idx": 189,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\benaja-germann-N-GC1dMXwvA-unsplash.jpg"
+    },
+    {
+      "idx": 190,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\bernd-dittrich-cVYzpsQiAiA-unsplash.jpg"
+    },
+    {
+      "idx": 191,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\bernd-dittrich-iv0nMDmYYbU-unsplash.jpg"
+    },
+    {
+      "idx": 192,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\bernd-dittrich-og4TkuLTfhg-unsplash.jpg"
+    },
+    {
+      "idx": 193,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\bernd-dittrich-xgab1n88Srg-unsplash.jpg"
+    },
+    {
+      "idx": 194,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\boris-misevic-oLXTY5zz1Tc-unsplash.jpg"
+    },
+    {
+      "idx": 195,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\brendan-beale-ZJh5GUgNngo-unsplash.jpg"
+    },
+    {
+      "idx": 196,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\brina-blum-UCxGjDhopsQ-unsplash.jpg"
+    },
+    {
+      "idx": 197,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\calin-stan--M7pmQjKzDQ-unsplash.jpg"
+    },
+    {
+      "idx": 198,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\casey-horner-BxMw-QFdPF4-unsplash.jpg"
+    },
+    {
+      "idx": 199,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\chad-madden-9HDfRHhCxME-unsplash.jpg"
+    },
+    {
+      "idx": 200,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\chris-holgersson-zshyCr6HGw0-unsplash.jpg"
+    },
+    {
+      "idx": 201,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\chris-montgomery-l4ut3OqP-UM-unsplash.jpg"
+    },
+    {
+      "idx": 202,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\cole-freeman-vGMWGMfp5hg-unsplash.jpg"
+    },
+    {
+      "idx": 203,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\cristofer-maximilian-yCfmQo1DIzw-unsplash.jpg"
+    },
+    {
+      "idx": 204,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\damien-checoury-ZhGbAXHq38A-unsplash.jpg"
+    },
+    {
+      "idx": 205,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\daniel-frank-MdphLdlMlf8-unsplash.jpg"
+    },
+    {
+      "idx": 206,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\daniel-j-schwarz-itHh7CVTzfM-unsplash.jpg"
+    },
+    {
+      "idx": 207,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dave-herring-0fq5mr_cBcA-unsplash.jpg"
+    },
+    {
+      "idx": 208,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dave-hoefler-ow6bOUW7GMY-unsplash.jpg"
+    },
+    {
+      "idx": 209,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dave-hoefler-tw8zKdo6Ct4-unsplash.jpg"
+    },
+    {
+      "idx": 210,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\david-kovalenko-ohhbshz38SQ-unsplash.jpg"
+    },
+    {
+      "idx": 211,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dawson-mccormick-KuI5bEhjvf4-unsplash.jpg"
+    },
+    {
+      "idx": 212,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dean-ricciardi-IcszigtEHTU-unsplash.jpg"
+    },
+    {
+      "idx": 213,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dillon-austin-5BOWyfIvaJo-unsplash.jpg"
+    },
+    {
+      "idx": 214,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\dorel-gnatiuc-rlXgUH7Sh_I-unsplash.jpg"
+    },
+    {
+      "idx": 215,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\eberhard-grossgasteiger-EU_rz48u8sY-unsplash.jpg"
+    },
+    {
+      "idx": 216,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\eberhard-grossgasteiger-MPaoDigkbGA-unsplash.jpg"
+    },
+    {
+      "idx": 217,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\eberhard-grossgasteiger-wUWP53W7KbY-unsplash.jpg"
+    },
+    {
+      "idx": 218,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\eberhard-grossgasteiger-YJsDlw9yHWs-unsplash.jpg"
+    },
+    {
+      "idx": 219,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\einar-ingi-sigmundsson-Rf7mZ_OIqPU-unsplash.jpg"
+    },
+    {
+      "idx": 220,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\elena-mozhvilo-tvDuKySFy_o-unsplash.jpg"
+    },
+    {
+      "idx": 221,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\elijah-mears-nW3N78niwss-unsplash.jpg"
+    },
+    {
+      "idx": 222,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\elizabeth-gottwald-wkrmkg70p80-unsplash.jpg"
+    },
+    {
+      "idx": 223,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\enaled-orasty-2aCHkqIJpxM-unsplash.jpg"
+    },
+    {
+      "idx": 224,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ethan-dow-0GlH2KooS6Q-unsplash.jpg"
+    },
+    {
+      "idx": 225,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ethan-dow-xO_FogftzPw-unsplash.jpg"
+    },
+    {
+      "idx": 226,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\etienne-lehuede-PRGPw7sDhBw-unsplash.jpg"
+    },
+    {
+      "idx": 227,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\evan-leith-plLiJX7lZtQ-unsplash.jpg"
+    },
+    {
+      "idx": 228,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\fabian-oelkers-dJ8U37Nd_h0-unsplash.jpg"
+    },
+    {
+      "idx": 229,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\garidy-sanders-L-3vdxcF-dc-unsplash.jpg"
+    },
+    {
+      "idx": 230,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\geran-de-klerk-uYkdJEYNwSM-unsplash.jpg"
+    },
+    {
+      "idx": 231,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\guillaume-bourdages-VKMx4lonuLg-unsplash.jpg"
+    },
+    {
+      "idx": 232,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\guille-pozzi-jWLBon5t0c4-unsplash.jpg"
+    },
+    {
+      "idx": 233,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\hans-isaacson-5jU3zkieZYA-unsplash.jpg"
+    },
+    {
+      "idx": 234,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\harrison-steen-WKT-I5lfo8Y-unsplash.jpg"
+    },
+    {
+      "idx": 235,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\henry-be-Tupfd1MA4hQ-unsplash.jpg"
+    },
+    {
+      "idx": 236,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\honza-reznik-eu25syH-SaE-unsplash.jpg"
+    },
+    {
+      "idx": 237,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\honza-reznik-tUsIUWNEtsQ-unsplash.jpg"
+    },
+    {
+      "idx": 238,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\hugh-whyte-733vQRqUNZQ-unsplash.jpg"
+    },
+    {
+      "idx": 239,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ivana-cajina-dQejX2ucPBs-unsplash.jpg"
+    },
+    {
+      "idx": 240,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\izuddin-helmi-adnan-8VJDHw3daGk-unsplash.jpg"
+    },
+    {
+      "idx": 241,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\j-a-n-u-p-r-a-s-a-d-3WGsI51rL7E-unsplash.jpg"
+    },
+    {
+      "idx": 242,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jakob-owens-zGSWfxtMvJQ-unsplash.jpg"
+    },
+    {
+      "idx": 243,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jan-schulz-webdesigner-stuttgart-iE9k36TlRmI-unsplash.jpg"
+    },
+    {
+      "idx": 244,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jay-mantri-TFyi0QOx08c-unsplash.jpg"
+    },
+    {
+      "idx": 245,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jeremy-perkins-Y6zQOIby_Ow-unsplash.jpg"
+    },
+    {
+      "idx": 246,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\joao-branco-bqkny17rS6o-unsplash.jpg"
+    },
+    {
+      "idx": 247,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jonas-jacobsson-kmwhg3N_B-4-unsplash.jpg"
+    },
+    {
+      "idx": 248,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\joseph-recca-1OJKxPCJbXk-unsplash.jpg"
+    },
+    {
+      "idx": 249,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jp-valery-EAx4OpPCSrs-unsplash.jpg"
+    },
+    {
+      "idx": 250,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\jp-valery-Y_SlWa1wB8Y-unsplash.jpg"
+    },
+    {
+      "idx": 251,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\julian-hochgesang-ICz0uCq8074-unsplash.jpg"
+    },
+    {
+      "idx": 252,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\julian-steenbergen-yIWXizbj7dM-unsplash.jpg"
+    },
+    {
+      "idx": 253,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\justin-ackison-3RbQGrzklHc-unsplash.jpg"
+    },
+    {
+      "idx": 254,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\justin-kauffman-a8lTjWJJgLA-unsplash.jpg"
+    },
+    {
+      "idx": 255,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\justin-luebke-Y0a6EeC1a6M-unsplash.jpg"
+    },
+    {
+      "idx": 256,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\keith-wickramasekara-N96-q4oeNrs-unsplash.jpg"
+    },
+    {
+      "idx": 257,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kellen-riggin--7qIMP70tJA-unsplash.jpg"
+    },
+    {
+      "idx": 258,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kirill-tonkikh-A-5dpyCguJs-unsplash.jpg"
+    },
+    {
+      "idx": 259,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ko-ko-win-ArlEcDy4tlU-unsplash.jpg"
+    },
+    {
+      "idx": 260,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs--3jZpQHq3FE-unsplash.jpg"
+    },
+    {
+      "idx": 261,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-AY27rP4n4d8-unsplash.jpg"
+    },
+    {
+      "idx": 262,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-gvAW89kbDUk-unsplash.jpg"
+    },
+    {
+      "idx": 263,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-HQHSzvTHYI0-unsplash.jpg"
+    },
+    {
+      "idx": 264,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-Nx2UF4e6VOk-unsplash.jpg"
+    },
+    {
+      "idx": 265,
+      "gflops": 0.0,
+      "stage": 1,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-TIUC6Mq39mk-unsplash.jpg"
+    },
+    {
+      "idx": 266,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-TlJSzJlPRc8-unsplash.jpg"
+    },
+    {
+      "idx": 267,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-WBXF3C8d2oM-unsplash.jpg"
+    },
+    {
+      "idx": 268,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-XTHG2ftvSQA-unsplash.jpg"
+    },
+    {
+      "idx": 269,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kristaps-ungurs-yTwtODT8XR4-unsplash.jpg"
+    },
+    {
+      "idx": 270,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kurt-liebhaeuser-dBuBvDnDX2Q-unsplash.jpg"
+    },
+    {
+      "idx": 271,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-30WeS4oHfDM-unsplash.jpg"
+    },
+    {
+      "idx": 272,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-3GkBT-8fDRE-unsplash.jpg"
+    },
+    {
+      "idx": 273,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-66W1hKP7Xvg-unsplash.jpg"
+    },
+    {
+      "idx": 274,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-6IgG18WaYGA-unsplash.jpg"
+    },
+    {
+      "idx": 275,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-ePnzLfbHeMw-unsplash.jpg"
+    },
+    {
+      "idx": 276,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-gzTKexTkvrY-unsplash.jpg"
+    },
+    {
+      "idx": 277,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-Ibm4PFMw60s-unsplash.jpg"
+    },
+    {
+      "idx": 278,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-IWv0j0Ty2Lw-unsplash.jpg"
+    },
+    {
+      "idx": 279,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-jo9mXccPje4-unsplash.jpg"
+    },
+    {
+      "idx": 280,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-MeahFD3Ldio-unsplash.jpg"
+    },
+    {
+      "idx": 281,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-NUZjuwWTGQg-unsplash.jpg"
+    },
+    {
+      "idx": 282,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-S-awcL4O_vg-unsplash.jpg"
+    },
+    {
+      "idx": 283,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-SeJLzJ2YcwQ-unsplash.jpg"
+    },
+    {
+      "idx": 284,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-TfsBR17bmAI-unsplash.jpg"
+    },
+    {
+      "idx": 285,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\kym-mackinnon-XzDVr8EhGnU-unsplash.jpg"
+    },
+    {
+      "idx": 286,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\larry-chen-Nte-4RiRfwU-unsplash.jpg"
+    },
+    {
+      "idx": 287,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\leon-seierlein-CdW7DkJ4FKc-unsplash.jpg"
+    },
+    {
+      "idx": 288,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\levi-bare-pouX67ISg_k-unsplash.jpg"
+    },
+    {
+      "idx": 289,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\liam-pozz-yjmJBkKn26k-unsplash.jpg"
+    },
+    {
+      "idx": 290,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\lidya-nada-9pgh8AHfz8I-unsplash.jpg"
+    },
+    {
+      "idx": 291,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\lili-kovac-795KLb6DI7E-unsplash.jpg"
+    },
+    {
+      "idx": 292,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\lili-kovac-TmvReoXVOyA-unsplash.jpg"
+    },
+    {
+      "idx": 293,
+      "gflops": 0.0,
+      "stage": 1,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\luca-micheli-BKfu9JNYRQc-unsplash.jpg"
+    },
+    {
+      "idx": 294,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\lucas-ludwig-BzHBWSbrDuA-unsplash.jpg"
+    },
+    {
+      "idx": 295,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\lucas-ludwig-eOov7MDQzAk-unsplash.jpg"
+    },
+    {
+      "idx": 296,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\luismi-sanchez-2EGnGR3OKww-unsplash.jpg"
+    },
+    {
+      "idx": 297,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\luke-paris-M3vZnV7-hPk-unsplash.jpg"
+    },
+    {
+      "idx": 298,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\maciek-sulkowski-58tP7g7x1LQ-unsplash.jpg"
+    },
+    {
+      "idx": 299,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\maksym-diachenko-jpyqRIuv2DI-unsplash.jpg"
+    },
+    {
+      "idx": 300,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\malik-skydsgaard-RBecmwlKUS4-unsplash.jpg"
+    },
+    {
+      "idx": 301,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marcin-jozwiak-_Ibr3e8y5po-unsplash.jpg"
+    },
+    {
+      "idx": 302,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marcin-jozwiak-nnbTctQ9L2w-unsplash.jpg"
+    },
+    {
+      "idx": 303,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-bibgRlPh5EE-unsplash.jpg"
+    },
+    {
+      "idx": 304,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-Ds5iv1xhMRY-unsplash.jpg"
+    },
+    {
+      "idx": 305,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-EmJy3_FV1ZI-unsplash.jpg"
+    },
+    {
+      "idx": 306,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-F9_nfytJ9fo-unsplash.jpg"
+    },
+    {
+      "idx": 307,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-FrQjnVgiFPQ-unsplash.jpg"
+    },
+    {
+      "idx": 308,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-gGcrMV1OSAs-unsplash.jpg"
+    },
+    {
+      "idx": 309,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-H6Wov65zqsE-unsplash.jpg"
+    },
+    {
+      "idx": 310,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-h8LT_LA_GDQ-unsplash.jpg"
+    },
+    {
+      "idx": 311,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\marek-piwnicki-ieVbO8spLZY-unsplash.jpg"
+    },
+    {
+      "idx": 312,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\mathieu-odin-qi_HNlbCff0-unsplash.jpg"
+    },
+    {
+      "idx": 313,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\matthew-YzaiSMpzH9w-unsplash.jpg"
+    },
+    {
+      "idx": 314,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\max-bottinger-fEIjWVP_Xjc-unsplash.jpg"
+    },
+    {
+      "idx": 315,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\max-okhrimenko-iz2jYuf0uN4-unsplash.jpg"
+    },
+    {
+      "idx": 316,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\melina-kiefer-0AfMtHcK-YQ-unsplash.jpg"
+    },
+    {
+      "idx": 317,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\micah-hallahan-4Pny71fK--k-unsplash.jpg"
+    },
+    {
+      "idx": 318,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\michael-hacker-bQoCZR0YW_w-unsplash.jpg"
+    },
+    {
+      "idx": 319,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\michael-olsen-h_T5EH4yXBI-unsplash.jpg"
+    },
+    {
+      "idx": 320,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\mike-dennler-T9CktnMI8TQ-unsplash.jpg"
+    },
+    {
+      "idx": 321,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\muhammad-masood-5EVrQKXPa5g-unsplash.jpg"
+    },
+    {
+      "idx": 322,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\muzammil-soorma-k627Fn-spUg-unsplash.jpg"
+    },
+    {
+      "idx": 323,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nathan-anderson-0mZLht43A_c-unsplash.jpg"
+    },
+    {
+      "idx": 324,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nathan-anderson-J8bpdsKmN1o-unsplash.jpg"
+    },
+    {
+      "idx": 325,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nathan-dumlao-EIYtJ2WaK68-unsplash.jpg"
+    },
+    {
+      "idx": 326,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nathan-queloz-AqJKj-8ogzI-unsplash.jpg"
+    },
+    {
+      "idx": 327,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\neha-maheen-mahfin-QseuzWDt_UE-unsplash.jpg"
+    },
+    {
+      "idx": 328,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\neostalgic-DzUxaWweqXI-unsplash.jpg"
+    },
+    {
+      "idx": 329,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nic-y-c-LPwx5fHnkw4-unsplash.jpg"
+    },
+    {
+      "idx": 330,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nils-stahl-GbXf-JJJI2Y-unsplash.jpg"
+    },
+    {
+      "idx": 331,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\nitish-meena-ytGtKR94nAI-unsplash.jpg"
+    },
+    {
+      "idx": 332,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\noah-silliman-CEnE2kDpjZQ-unsplash.jpg"
+    },
+    {
+      "idx": 333,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\oleg-chursin-vaPoJZB9Mzg-unsplash.jpg"
+    },
+    {
+      "idx": 334,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\olena-sergienko-0brGSwknRsI-unsplash.jpg"
+    },
+    {
+      "idx": 335,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\olena-sergienko-DnnEpb92et0-unsplash.jpg"
+    },
+    {
+      "idx": 336,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\oliver-roos-4eu417cVNo4-unsplash.jpg"
+    },
+    {
+      "idx": 337,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ouael-ben-salah-TB3_GhqtxAE-unsplash.jpg"
+    },
+    {
+      "idx": 338,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\parker-hilton-vFzZ1_LPttk-unsplash.jpg"
+    },
+    {
+      "idx": 339,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pat-whelen-ASEBT9QA6v0-unsplash.jpg"
+    },
+    {
+      "idx": 340,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pat-whelen-eUywHBGooBo-unsplash.jpg"
+    },
+    {
+      "idx": 341,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pat-whelen-kf4Pvq5Vx9M-unsplash.jpg"
+    },
+    {
+      "idx": 342,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\patrick-federi-SAVCXJ6LYTU-unsplash.jpg"
+    },
+    {
+      "idx": 343,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\patrick-schneider-I4fDK4Fz_vw-unsplash.jpg"
+    },
+    {
+      "idx": 344,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\paul-pastourmatzis-OZdKEwDXXJU-unsplash.jpg"
+    },
+    {
+      "idx": 345,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\paul-pastourmatzis-Pa6cSkwvF8k-unsplash.jpg"
+    },
+    {
+      "idx": 346,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\paul-pastourmatzis-y3goGHCPylY-unsplash.jpg"
+    },
+    {
+      "idx": 347,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\paul-trienekens-SVur00PsY38-unsplash.jpg"
+    },
+    {
+      "idx": 348,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pavlo-rekun-B4yUqTV5Au0-unsplash.jpg"
+    },
+    {
+      "idx": 349,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pawan-thapa-AXB3kLhUDY8-unsplash.jpg"
+    },
+    {
+      "idx": 350,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\pine-watt-2Hzmz15wGik-unsplash.jpg"
+    },
+    {
+      "idx": 351,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\porter-raab-zTbIQgZYAJM-unsplash.jpg"
+    },
+    {
+      "idx": 352,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\rafal-jedrzejek-EfC37DkWAJ0-unsplash.jpg"
+    },
+    {
+      "idx": 353,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\rahul-chakraborty-4MwNNPxCq6k-unsplash.jpg"
+    },
+    {
+      "idx": 354,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\raymond-burrage-1LSNEp6bU9U-unsplash.jpg"
+    },
+    {
+      "idx": 355,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\red-zeppelin-3IjdrObWrAQ-unsplash.jpg"
+    },
+    {
+      "idx": 356,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\red-zeppelin-Ay2PtJjOqos-unsplash.jpg"
+    },
+    {
+      "idx": 357,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\redd-f-wxkHg1Tegh4-unsplash.jpg"
+    },
+    {
+      "idx": 358,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\renaldo-matamoro-uzI7fVVwlJI-unsplash.jpg"
+    },
+    {
+      "idx": 359,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\rog-shafi-mVFTdCkshMI-unsplash.jpg"
+    },
+    {
+      "idx": 360,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ron-whitaker-aow5C0Y9MjY-unsplash.jpg"
+    },
+    {
+      "idx": 361,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ronald-smeets-QdmJzausBHA-unsplash.jpg"
+    },
+    {
+      "idx": 362,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\rosalind-chang-qoEbOp0T16c-unsplash.jpg"
+    },
+    {
+      "idx": 363,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\ryan-stone-zwVihRS0jIw-unsplash.jpg"
+    },
+    {
+      "idx": 364,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\sajad-baharvandi-xtj4Yhvjsvk-unsplash.jpg"
+    },
+    {
+      "idx": 365,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\salmen-bejaoui-5D-5BHyNLt0-unsplash.jpg"
+    },
+    {
+      "idx": 366,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\sante-capobianco-a89LR5R20k4-unsplash.jpg"
+    },
+    {
+      "idx": 367,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\sean-foster-rMCNleINHPw-unsplash.jpg"
+    },
+    {
+      "idx": 368,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\sean-foster-ulNJ7tgraTo-unsplash.jpg"
+    },
+    {
+      "idx": 369,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\shaah-shahidh-Xqj_cMVI3-E-unsplash.jpg"
+    },
+    {
+      "idx": 370,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\shivansh-singh-MuD4DADl9fc-unsplash.jpg"
+    },
+    {
+      "idx": 371,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\soheb-zaidi-Hp8NymG7IIU-unsplash.jpg"
+    },
+    {
+      "idx": 372,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\stefan-briggs-QnTrOktAp9k-unsplash.jpg"
+    },
+    {
+      "idx": 373,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\steije-hillewaert-I8gOQo-CXQk-unsplash.jpg"
+    },
+    {
+      "idx": 374,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\subhasish-dutta-toW4Nybgl_M-unsplash.jpg"
+    },
+    {
+      "idx": 375,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\sylwia-bartyzel-tME8s001BNQ-unsplash.jpg"
+    },
+    {
+      "idx": 376,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tandya-rachmat-UapXwTcw5XE-unsplash.jpg"
+    },
+    {
+      "idx": 377,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tautvydas-juknevicius-rYO6kc3mXfo-unsplash.jpg"
+    },
+    {
+      "idx": 378,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\thomas-tixtaaz-RA6vbIVis2Y-unsplash.jpg"
+    },
+    {
+      "idx": 379,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tim-mossholder-p3kpqGBRPok-unsplash.jpg"
+    },
+    {
+      "idx": 380,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tobias-reich-0AGM_55Beuw-unsplash.jpg"
+    },
+    {
+      "idx": 381,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tobias-tullius-RhjVGxILcqE-unsplash.jpg"
+    },
+    {
+      "idx": 382,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tomas-kor-IY33j3_vpIY-unsplash.jpg"
+    },
+    {
+      "idx": 383,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tomas-kor-skyj5sJOim8-unsplash.jpg"
+    },
+    {
+      "idx": 384,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tomas-trajan-tU1vOEIYucQ-unsplash.jpg"
+    },
+    {
+      "idx": 385,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tony-l-lNJK66HPWag-unsplash.jpg"
+    },
+    {
+      "idx": 386,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tony-phan-xnT_Yyw_Di8-unsplash.jpg"
+    },
+    {
+      "idx": 387,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\tyler-lastovich-KQU1OHFLKgE-unsplash.jpg"
+    },
+    {
+      "idx": 388,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\usman-omar-ho7e8JYEo3w-unsplash.jpg"
+    },
+    {
+      "idx": 389,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\v2osk-1Z2niiBPg5A-unsplash.jpg"
+    },
+    {
+      "idx": 390,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\vashishtha-jogi-FRphS4dfsMk-unsplash.jpg"
+    },
+    {
+      "idx": 391,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\wes-hicks-u-jh6blYQmQ-unsplash.jpg"
+    },
+    {
+      "idx": 392,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\will-swann-nYvZYB2NKdY-unsplash.jpg"
+    },
+    {
+      "idx": 393,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\wunna-aung-DubvD-hEd3M-unsplash.jpg"
+    },
+    {
+      "idx": 394,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\yang-song-PTgPdhrg5aQ-unsplash.jpg"
+    },
+    {
+      "idx": 395,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\yann-allegre--LAsMAK_qok-unsplash.jpg"
+    },
+    {
+      "idx": 396,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\yannik-mika-ymRMOsSgRRA-unsplash.jpg"
+    },
+    {
+      "idx": 397,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\zach-taiji-iBh14jRMBI4-unsplash.jpg"
+    },
+    {
+      "idx": 398,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\zainal-azrin-mohamad-saari-4NBUUxceWf4-unsplash.jpg"
+    },
+    {
+      "idx": 399,
+      "gflops": 0.0,
+      "stage": 2,
+      "fine_class": "Normal",
+      "path": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\nofire\\zetong-li-HLvjhUqi1bM-unsplash.jpg"
+    }
+  ],
+  "saliency_paths": [
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\18763523793_d0339aed90_o.jpg",
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\20680295374_7af01a40b6_o.jpg",
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\21195748828_52755e4eb7_o.jpg",
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\23850021011_1c39edaffb_o.jpg",
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\26131738158_9595576836_o.jpg",
+    "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244\\val\\fire\\27357310139_1aa286af73_o.jpg"
+  ],
+  "confusion_at_default_threshold": [
+    [
+      160,
+      86
+    ],
+    [
+      96,
+      60
+    ]
+  ],
+  "baseline": {
+    "val_acc": 0.42039800995024873,
+    "mean_latency_ms_sampled": 18.042062891026944,
+    "confusion": [
+      [
+        29,
+        217
+      ],
+      [
+        16,
+        140
+      ]
+    ]
+  },
+  "ee_at_default": {
+    "val_acc": 0.5472636815920398,
+    "mean_latency_ms": 34.961720398889014,
+    "exit_rate": 0.004975124378109453
+  }
+}

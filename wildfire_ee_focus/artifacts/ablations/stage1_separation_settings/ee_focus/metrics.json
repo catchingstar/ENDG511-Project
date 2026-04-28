@@ -1,0 +1,36 @@
+{
+  "name": "ee_focus",
+  "phase1_epochs": 12,
+  "phase2_epochs": 12,
+  "phase2_alpha": 0.7,
+  "phase2_fn_penalty": 20.0,
+  "separation_weight": 0.35,
+  "separation_margin": 0.7,
+  "saliency_beta": 0.35,
+  "stable_clear_pfire": 0.4,
+  "stable_fire_pfire": 0.6,
+  "val_loss_final_only": 0.3155074345867698,
+  "val_acc_final_only": 0.898936170212766,
+  "confusion_final_only": [
+    [
+      304,
+      8
+    ],
+    [
+      49,
+      203
+    ]
+  ],
+  "n_samples": 564,
+  "val_acc_glance_only": 0.8705673758865248,
+  "val_acc_band_routing": 0.9095744680851063,
+  "early_exit_rate_band": 0.44680851063829785,
+  "clear_stable_exit_rate": 0.7660256410256411,
+  "fire_stable_deep_rate": 0.8650793650793651,
+  "ambiguous_rate": 0.11170212765957446,
+  "margin_mean": 0.1834061224647659,
+  "margin_std": 1.964353084564209,
+  "margin_mean_clear": -1.1597391532208674,
+  "margin_mean_fire": 1.8463478923612644,
+  "margin_gap": 3.006087045582132
+}

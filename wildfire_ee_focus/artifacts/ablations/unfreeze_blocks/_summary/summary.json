@@ -1,0 +1,269 @@
+{
+  "experiment": "unfreeze_blocks",
+  "runs": [
+    {
+      "requested_unfrozen_blocks": 0,
+      "actual_unfrozen_blocks": 0,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 2,
+        "val_acc": 0.9105131414267835,
+        "val_loss": 0.24465960642796136,
+        "confusion": [
+          [
+            793,
+            48
+          ],
+          [
+            95,
+            662
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.2521576256944381,
+        "val_acc": 0.9180929095354523,
+        "confusion": [
+          [
+            409,
+            26
+          ],
+          [
+            41,
+            342
+          ]
+        ],
+        "n_samples": 818
+      }
+    },
+    {
+      "requested_unfrozen_blocks": 1,
+      "actual_unfrozen_blocks": 1,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 4,
+        "val_acc": 0.9142678347934918,
+        "val_loss": 0.2278899541859036,
+        "confusion": [
+          [
+            814,
+            27
+          ],
+          [
+            110,
+            647
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.23209248260938742,
+        "val_acc": 0.9242053789731052,
+        "confusion": [
+          [
+            421,
+            14
+          ],
+          [
+            48,
+            335
+          ]
+        ],
+        "n_samples": 818
+      }
+    },
+    {
+      "requested_unfrozen_blocks": 2,
+      "actual_unfrozen_blocks": 2,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 4,
+        "val_acc": 0.9392991239048811,
+        "val_loss": 0.15353535807625074,
+        "confusion": [
+          [
+            820,
+            21
+          ],
+          [
+            76,
+            681
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.13865855857183415,
+        "val_acc": 0.9462102689486552,
+        "confusion": [
+          [
+            425,
+            10
+          ],
+          [
+            34,
+            349
+          ]
+        ],
+        "n_samples": 818
+      }
+    },
+    {
+      "requested_unfrozen_blocks": 4,
+      "actual_unfrozen_blocks": 4,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 4,
+        "val_acc": 0.9505632040050063,
+        "val_loss": 0.13432195170949188,
+        "confusion": [
+          [
+            833,
+            8
+          ],
+          [
+            71,
+            686
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.12080413664174255,
+        "val_acc": 0.9584352078239609,
+        "confusion": [
+          [
+            428,
+            7
+          ],
+          [
+            27,
+            356
+          ]
+        ],
+        "n_samples": 818
+      }
+    },
+    {
+      "requested_unfrozen_blocks": 6,
+      "actual_unfrozen_blocks": 6,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 4,
+        "val_acc": 0.9574468085106383,
+        "val_loss": 0.11508334964252682,
+        "confusion": [
+          [
+            825,
+            16
+          ],
+          [
+            52,
+            705
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.10648430617922384,
+        "val_acc": 0.9669926650366748,
+        "confusion": [
+          [
+            426,
+            9
+          ],
+          [
+            18,
+            365
+          ]
+        ],
+        "n_samples": 818
+      }
+    },
+    {
+      "requested_unfrozen_blocks": 10,
+      "actual_unfrozen_blocks": 10,
+      "total_backbone_blocks": 10,
+      "epochs_head": 2,
+      "epochs_phase2": 4,
+      "head_lr": 0.001,
+      "backbone_lr": 5e-05,
+      "test_fraction": 0.5,
+      "test_subset_seed": 42,
+      "test_images_used": 818,
+      "test_images_total": 1637,
+      "best_val": {
+        "epoch": 4,
+        "val_acc": 0.9568210262828536,
+        "val_loss": 0.11838745933786053,
+        "confusion": [
+          [
+            830,
+            11
+          ],
+          [
+            58,
+            699
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "test": {
+        "val_loss": 0.1089436802785379,
+        "val_acc": 0.960880195599022,
+        "confusion": [
+          [
+            428,
+            7
+          ],
+          [
+            25,
+            358
+          ]
+        ],
+        "n_samples": 818
+      }
+    }
+  ]
+}

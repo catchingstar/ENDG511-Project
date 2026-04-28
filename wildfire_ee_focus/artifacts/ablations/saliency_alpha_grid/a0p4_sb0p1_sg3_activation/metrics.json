@@ -1,0 +1,44 @@
+{
+  "alpha": 0.4,
+  "saliency_beta": 0.1,
+  "saliency_gamma": 3.0,
+  "saliency_mode": "activation",
+  "tag": "a0p4_sb0p1_sg3_activation",
+  "val_final_only": {
+    "val_loss": 0.2967547059059143,
+    "val_acc": 0.855,
+    "confusion": [
+      [
+        89,
+        24
+      ],
+      [
+        5,
+        82
+      ]
+    ],
+    "n_samples": 200
+  },
+  "ee_routing": {
+    "val_acc": 0.895,
+    "exit_rate": 0.38,
+    "confusion": [
+      [
+        98,
+        15
+      ],
+      [
+        6,
+        81
+      ]
+    ],
+    "n_samples": 200,
+    "threshold": 0.7,
+    "temperature": 1.0,
+    "saliency_mode": "activation",
+    "saliency_gamma": 3.0,
+    "prior_center_y": 0.58,
+    "prior_sigma_x": 0.28,
+    "prior_sigma_y": 0.22
+  }
+}

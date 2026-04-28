@@ -1,0 +1,173 @@
+{
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_calibrated.pt",
+  "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+  "calibrated_settings": {
+    "tau": 0.5,
+    "temperature": 0.8,
+    "clear_bias": 0.2,
+    "pclear_shift": 0.0,
+    "selection_objective": "accuracy",
+    "selection_source": "fallback_best_acc",
+    "from_checkpoint_calibration": {
+      "fine_tune_clear": false,
+      "ft_epochs": 5,
+      "ft_lr": 0.0001,
+      "ft_clear_bias": 1.25,
+      "temps_tested": [
+        0.8,
+        0.9,
+        1.0
+      ],
+      "tau": 0.5,
+      "recenter": false,
+      "clear_bias": 0.2,
+      "min_std": 0.16,
+      "min_spread": 0.75,
+      "min_gap": 0.65,
+      "selection_objective": "accuracy",
+      "recommended": {
+        "temp": 0.8,
+        "eer": 50.07092356681824,
+        "acc": 0.8099290728569031,
+        "std": 0.27332115173339844,
+        "spread": 0.9462819695472717,
+        "shift": 0.0,
+        "mean_clear": NaN,
+        "mean_fire": NaN,
+        "gap": 0.37469565868377686,
+        "clear_bias": 0.2,
+        "selection_objective": "accuracy",
+        "selection_source": "fallback_best_acc"
+      }
+    }
+  },
+  "checkpoint_config": {
+    "input_size": 128,
+    "crop_size": 112,
+    "exit_after_inner_block": 4,
+    "ee_threshold": 0.5,
+    "alpha": 0.4,
+    "phase2_alpha": 0.3,
+    "saliency_beta": 0.35,
+    "fn_penalty": 10.0,
+    "phase2_fn_penalty": 15.0,
+    "phase2_separation_weight": 0.4,
+    "phase2_separation_margin": 0.75,
+    "backbone_lr": 0.0001,
+    "branch_lr": 0.0001,
+    "phase2_glance_adapter_lr": 5e-05,
+    "phase2_deep_branch_lr": 2e-05,
+    "exit_head_type": "dual_pool_mlp",
+    "exit_head_hidden_dim": 256
+  },
+  "splits": {
+    "val": {
+      "glance_only_calibrated": {
+        "val_loss": 0.44254800174253206,
+        "val_acc": 0.8099290780141843,
+        "confusion": [
+          [
+            307,
+            88
+          ],
+          [
+            46,
+            264
+          ]
+        ],
+        "n_samples": 705,
+        "temperature": 0.8,
+        "clear_bias": 0.2,
+        "pclear_shift": 0.0
+      },
+      "final_only": {
+        "val_loss": 0.31837025397846885,
+        "val_acc": 0.8936170212765957,
+        "confusion": [
+          [
+            385,
+            10
+          ],
+          [
+            65,
+            245
+          ]
+        ],
+        "n_samples": 705
+      },
+      "routed_calibrated": {
+        "val_acc": 0.873758865248227,
+        "exit_rate": 0.500709219858156,
+        "confusion": [
+          [
+            382,
+            13
+          ],
+          [
+            76,
+            234
+          ]
+        ],
+        "n_samples": 705,
+        "threshold": 0.5,
+        "temperature": 0.8,
+        "clear_bias": 0.2,
+        "pclear_shift": 0.0
+      }
+    },
+    "test": {
+      "glance_only_calibrated": {
+        "val_loss": 0.41884375402801916,
+        "val_acc": 0.8337950138504155,
+        "confusion": [
+          [
+            314,
+            89
+          ],
+          [
+            31,
+            288
+          ]
+        ],
+        "n_samples": 722,
+        "temperature": 0.8,
+        "clear_bias": 0.2,
+        "pclear_shift": 0.0
+      },
+      "final_only": {
+        "val_loss": 0.23669223148902038,
+        "val_acc": 0.9196675900277008,
+        "confusion": [
+          [
+            393,
+            10
+          ],
+          [
+            48,
+            271
+          ]
+        ],
+        "n_samples": 722
+      },
+      "routed_calibrated": {
+        "val_acc": 0.9127423822714681,
+        "exit_rate": 0.4778393351800554,
+        "confusion": [
+          [
+            396,
+            7
+          ],
+          [
+            56,
+            263
+          ]
+        ],
+        "n_samples": 722,
+        "threshold": 0.5,
+        "temperature": 0.8,
+        "clear_bias": 0.2,
+        "pclear_shift": 0.0
+      }
+    }
+  }
+}

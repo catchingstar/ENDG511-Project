@@ -1,0 +1,36 @@
+{
+  "alpha": 0.4,
+  "saliency_beta": 0.1,
+  "tag": "a0p4_sb0p1",
+  "val_final_only": {
+    "val_loss": 0.3071389627456665,
+    "val_acc": 0.875,
+    "confusion": [
+      [
+        90,
+        23
+      ],
+      [
+        2,
+        85
+      ]
+    ],
+    "n_samples": 200
+  },
+  "ee_routing": {
+    "val_acc": 0.88,
+    "exit_rate": 0.38,
+    "confusion": [
+      [
+        93,
+        20
+      ],
+      [
+        4,
+        83
+      ]
+    ],
+    "n_samples": 200,
+    "threshold": 0.7
+  }
+}

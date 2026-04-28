@@ -1,0 +1,109 @@
+# ---------------------------------------------------------------------------
+# Datasets (raw + intermediate folders, kept out of git)
+# ---------------------------------------------------------------------------
+FOREST_FIRE_DATASET/
+selected_smoke_set/
+selected_smoke_set_version_244/
+the_wildfire_dataset_2n_version/
+the_wildfire_dataset_2n_version_244/
+wildfire smoke/
+
+# Match those names anywhere in the tree (e.g. wildfire_ee_focus/data/...)
+**/FOREST_FIRE_DATASET/
+**/selected_smoke_set/
+**/selected_smoke_set_version_244/
+**/the_wildfire_dataset_2n_version/
+**/the_wildfire_dataset_2n_version_244/
+**/wildfire smoke/
+
+# Calibration / eval NPZ blobs built from the datasets
+*.npz
+
+# ---------------------------------------------------------------------------
+# Large media (training/demo source videos)
+# ---------------------------------------------------------------------------
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+# Allow the annotated demo overlays in artifacts/inference_videos to still be
+# committed if you want them; uncomment to keep them out of git too:
+# wildfire_ee_focus/artifacts/inference_videos/
+
+# ---------------------------------------------------------------------------
+# Model weights (regenerate via training pipeline)
+# ---------------------------------------------------------------------------
+weights/
+**/weights/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.ckpt
+*.safetensors
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# ---------------------------------------------------------------------------
+# IDE / editor
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------------
+# OS
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------------------
+# Logs / scratch
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+*.bak
+.cache/

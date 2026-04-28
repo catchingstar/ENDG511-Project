@@ -1,0 +1,44 @@
+{
+  "requested_unfrozen_blocks": 1,
+  "actual_unfrozen_blocks": 1,
+  "total_backbone_blocks": 10,
+  "epochs_head": 2,
+  "epochs_phase2": 4,
+  "head_lr": 0.001,
+  "backbone_lr": 5e-05,
+  "test_fraction": 0.5,
+  "test_subset_seed": 42,
+  "test_images_used": 818,
+  "test_images_total": 1637,
+  "best_val": {
+    "epoch": 4,
+    "val_acc": 0.9142678347934918,
+    "val_loss": 0.2278899541859036,
+    "confusion": [
+      [
+        814,
+        27
+      ],
+      [
+        110,
+        647
+      ]
+    ],
+    "n_samples": 1598
+  },
+  "test": {
+    "val_loss": 0.23209248260938742,
+    "val_acc": 0.9242053789731052,
+    "confusion": [
+      [
+        421,
+        14
+      ],
+      [
+        48,
+        335
+      ]
+    ],
+    "n_samples": 818
+  }
+}

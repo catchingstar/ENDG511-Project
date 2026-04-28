@@ -1,0 +1,4 @@
+variant,top1_acc,top5_acc,latency_ms,model_size_mb,test_top1_acc,test_latency_ms,checkpoint,skipped,reason
+fp32,0.9561952440550688,,20.738270463965698,15.20142650604248,0.9627367135003054,19.824995234948297,C:\Users\User\Documents\IoT course\IoT project\ENDG511 Project\wildfire_ee_focus\artifacts\quantization\default\model_fp32.pt,,
+int8_dynamic_linear,0.9561952440550688,,28.90589242710444,15.19471263885498,0.9627367135003054,23.014501342023667,C:\Users\User\Documents\IoT course\IoT project\ENDG511 Project\wildfire_ee_focus\artifacts\quantization\default\model_int8_dynamic_linear.pt,,
+fp16_unavailable_non_cuda,,,,,,,,True,

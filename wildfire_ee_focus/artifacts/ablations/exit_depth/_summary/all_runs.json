@@ -1,0 +1,53 @@
+{
+  "experiment": "exit_depth",
+  "runs": {
+    "exit_after_inner_2": {
+      "exit_after_inner_block": 2,
+      "val_loss": 0.22832899963390743,
+      "val_acc": 0.9078014184397163,
+      "gflops_train_path": null,
+      "confusion": [
+        [
+          293,
+          19
+        ],
+        [
+          33,
+          219
+        ]
+      ]
+    },
+    "exit_after_inner_4": {
+      "exit_after_inner_block": 4,
+      "val_loss": 0.2650970289523297,
+      "val_acc": 0.8936170212765957,
+      "gflops_train_path": null,
+      "confusion": [
+        [
+          299,
+          13
+        ],
+        [
+          47,
+          205
+        ]
+      ]
+    },
+    "exit_after_inner_6": {
+      "exit_after_inner_block": 6,
+      "val_loss": 0.2159535528180447,
+      "val_acc": 0.9113475177304965,
+      "gflops_train_path": null,
+      "confusion": [
+        [
+          293,
+          19
+        ],
+        [
+          31,
+          221
+        ]
+      ]
+    }
+  }
+}

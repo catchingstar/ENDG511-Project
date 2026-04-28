@@ -1,0 +1,134 @@
+{
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_deep_recovered_from_further.pt",
+  "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+  "tau": 0.6,
+  "checkpoint_config": {
+    "input_size": 128,
+    "crop_size": 112,
+    "exit_after_inner_block": 4,
+    "ee_threshold": 0.6,
+    "alpha": 0.3,
+    "phase2_alpha": 0.4,
+    "saliency_beta": 0.35,
+    "fn_penalty": 10.0,
+    "phase2_fn_penalty": 20.0,
+    "phase2_separation_weight": 0.6,
+    "phase2_separation_margin": 0.75,
+    "backbone_lr": 0.0001,
+    "branch_lr": 0.0001,
+    "phase2_glance_adapter_lr": 5e-05,
+    "phase2_deep_branch_lr": 5e-07,
+    "exit_head_type": "dual_pool_mlp_no_norm",
+    "exit_head_hidden_dim": 256,
+    "ee_extra_inner_blocks": 1,
+    "continued_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model.pt",
+    "continue_epochs": 10,
+    "deep_path_recovery_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_further.pt",
+    "deep_path_recovery_epochs": 15,
+    "deep_path_recovery_lr": 5e-06,
+    "deep_path_last_blocks": 4,
+    "frozen_for_deep_path_recovery": [
+      "glance_backbone",
+      "exit1",
+      "saliency_head"
+    ]
+  },
+  "splits": {
+    "val": {
+      "glance_only": {
+        "val_loss": 0.428145369018273,
+        "val_acc": 0.814142678347935,
+        "confusion": [
+          [
+            763,
+            78
+          ],
+          [
+            219,
+            538
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "final_only": {
+        "val_loss": 0.16862559496414603,
+        "val_acc": 0.951188986232791,
+        "confusion": [
+          [
+            824,
+            17
+          ],
+          [
+            61,
+            696
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "routed": {
+        "val_acc": 0.951188986232791,
+        "exit_rate": 0.44242803504380473,
+        "confusion": [
+          [
+            823,
+            18
+          ],
+          [
+            60,
+            697
+          ]
+        ],
+        "n_samples": 1598,
+        "threshold": 0.6
+      }
+    },
+    "test": {
+      "glance_only": {
+        "val_loss": 0.4359483298326165,
+        "val_acc": 0.8081857055589493,
+        "confusion": [
+          [
+            784,
+            75
+          ],
+          [
+            239,
+            539
+          ]
+        ],
+        "n_samples": 1637
+      },
+      "final_only": {
+        "val_loss": 0.11766799313935611,
+        "val_acc": 0.9688454489920586,
+        "confusion": [
+          [
+            850,
+            9
+          ],
+          [
+            42,
+            736
+          ]
+        ],
+        "n_samples": 1637
+      },
+      "routed": {
+        "val_acc": 0.9700671960904093,
+        "exit_rate": 0.42944410507025044,
+        "confusion": [
+          [
+            849,
+            10
+          ],
+          [
+            39,
+            739
+          ]
+        ],
+        "n_samples": 1637,
+        "threshold": 0.6
+      }
+    }
+  }
+}

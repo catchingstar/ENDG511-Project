@@ -1,0 +1,16 @@
+{
+  "exit_after_inner_block": 6,
+  "val_loss": 0.2159535528180447,
+  "val_acc": 0.9113475177304965,
+  "gflops_train_path": null,
+  "confusion": [
+    [
+      293,
+      19
+    ],
+    [
+      31,
+      221
+    ]
+  ]
+}

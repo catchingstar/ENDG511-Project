@@ -1,0 +1,36 @@
+{
+  "name": "baseline",
+  "phase1_epochs": 12,
+  "phase2_epochs": 12,
+  "phase2_alpha": 0.6,
+  "phase2_fn_penalty": 20.0,
+  "separation_weight": 0.2,
+  "separation_margin": 0.45,
+  "saliency_beta": 0.35,
+  "stable_clear_pfire": 0.4,
+  "stable_fire_pfire": 0.6,
+  "val_loss_final_only": 0.235295587661222,
+  "val_acc_final_only": 0.9113475177304965,
+  "confusion_final_only": [
+    [
+      297,
+      15
+    ],
+    [
+      35,
+      217
+    ]
+  ],
+  "n_samples": 564,
+  "val_acc_glance_only": 0.8085106382978723,
+  "val_acc_band_routing": 0.9326241134751773,
+  "early_exit_rate_band": 0.3067375886524823,
+  "clear_stable_exit_rate": 0.5384615384615384,
+  "fire_stable_deep_rate": 0.9087301587301587,
+  "ambiguous_rate": 0.18617021276595744,
+  "margin_mean": 0.43910246872812086,
+  "margin_std": 1.422886848449707,
+  "margin_mean_clear": -0.47637196763967854,
+  "margin_mean_fire": 1.5725470089930154,
+  "margin_gap": 2.048918976632694
+}

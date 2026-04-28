@@ -1,0 +1,36 @@
+{
+  "name": "balanced_sep",
+  "phase1_epochs": 12,
+  "phase2_epochs": 12,
+  "phase2_alpha": 0.7,
+  "phase2_fn_penalty": 15.0,
+  "separation_weight": 0.35,
+  "separation_margin": 0.7,
+  "saliency_beta": 0.35,
+  "stable_clear_pfire": 0.4,
+  "stable_fire_pfire": 0.6,
+  "val_loss_final_only": 0.2576526490978051,
+  "val_acc_final_only": 0.9326241134751773,
+  "confusion_final_only": [
+    [
+      302,
+      10
+    ],
+    [
+      28,
+      224
+    ]
+  ],
+  "n_samples": 564,
+  "val_acc_glance_only": 0.8705673758865248,
+  "val_acc_band_routing": 0.9202127659574468,
+  "early_exit_rate_band": 0.4716312056737589,
+  "clear_stable_exit_rate": 0.8044871794871795,
+  "fire_stable_deep_rate": 0.8174603174603174,
+  "ambiguous_rate": 0.11347517730496454,
+  "margin_mean": -0.09068681753788752,
+  "margin_std": 2.037971019744873,
+  "margin_mean_clear": -1.4723878355983357,
+  "margin_mean_fire": 1.619990633394096,
+  "margin_gap": 3.0923784689924316
+}

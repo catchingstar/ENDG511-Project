@@ -1,0 +1,158 @@
+{
+  "settings": {
+    "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+    "batch_size": 8,
+    "phase1_epochs": 12,
+    "phase2_epochs": 12,
+    "stable_clear_pfire": 0.4,
+    "stable_fire_pfire": 0.6,
+    "exit_head_type": "dual_pool_mlp",
+    "exit_head_hidden_dim": 256
+  },
+  "runs": [
+    {
+      "name": "baseline",
+      "phase1_epochs": 12,
+      "phase2_epochs": 12,
+      "phase2_alpha": 0.6,
+      "phase2_fn_penalty": 20.0,
+      "separation_weight": 0.2,
+      "separation_margin": 0.45,
+      "saliency_beta": 0.35,
+      "stable_clear_pfire": 0.4,
+      "stable_fire_pfire": 0.6,
+      "val_loss_final_only": 0.235295587661222,
+      "val_acc_final_only": 0.9113475177304965,
+      "confusion_final_only": [
+        [
+          297,
+          15
+        ],
+        [
+          35,
+          217
+        ]
+      ],
+      "n_samples": 564,
+      "val_acc_glance_only": 0.8085106382978723,
+      "val_acc_band_routing": 0.9326241134751773,
+      "early_exit_rate_band": 0.3067375886524823,
+      "clear_stable_exit_rate": 0.5384615384615384,
+      "fire_stable_deep_rate": 0.9087301587301587,
+      "ambiguous_rate": 0.18617021276595744,
+      "margin_mean": 0.43910246872812086,
+      "margin_std": 1.422886848449707,
+      "margin_mean_clear": -0.47637196763967854,
+      "margin_mean_fire": 1.5725470089930154,
+      "margin_gap": 2.048918976632694
+    },
+    {
+      "name": "strong_sep",
+      "phase1_epochs": 12,
+      "phase2_epochs": 12,
+      "phase2_alpha": 0.6,
+      "phase2_fn_penalty": 20.0,
+      "separation_weight": 0.35,
+      "separation_margin": 0.7,
+      "saliency_beta": 0.35,
+      "stable_clear_pfire": 0.4,
+      "stable_fire_pfire": 0.6,
+      "val_loss_final_only": 0.293611827599139,
+      "val_acc_final_only": 0.9060283687943262,
+      "confusion_final_only": [
+        [
+          297,
+          15
+        ],
+        [
+          38,
+          214
+        ]
+      ],
+      "n_samples": 564,
+      "val_acc_glance_only": 0.8705673758865248,
+      "val_acc_band_routing": 0.9273049645390071,
+      "early_exit_rate_band": 0.4397163120567376,
+      "clear_stable_exit_rate": 0.7532051282051282,
+      "fire_stable_deep_rate": 0.8650793650793651,
+      "ambiguous_rate": 0.11170212765957446,
+      "margin_mean": 0.13312784071139833,
+      "margin_std": 1.8382481336593628,
+      "margin_mean_clear": -1.1127055271361501,
+      "margin_mean_fire": 1.6755882009036012,
+      "margin_gap": 2.7882937280397515
+    },
+    {
+      "name": "ee_focus",
+      "phase1_epochs": 12,
+      "phase2_epochs": 12,
+      "phase2_alpha": 0.7,
+      "phase2_fn_penalty": 20.0,
+      "separation_weight": 0.35,
+      "separation_margin": 0.7,
+      "saliency_beta": 0.35,
+      "stable_clear_pfire": 0.4,
+      "stable_fire_pfire": 0.6,
+      "val_loss_final_only": 0.3155074345867698,
+      "val_acc_final_only": 0.898936170212766,
+      "confusion_final_only": [
+        [
+          304,
+          8
+        ],
+        [
+          49,
+          203
+        ]
+      ],
+      "n_samples": 564,
+      "val_acc_glance_only": 0.8705673758865248,
+      "val_acc_band_routing": 0.9095744680851063,
+      "early_exit_rate_band": 0.44680851063829785,
+      "clear_stable_exit_rate": 0.7660256410256411,
+      "fire_stable_deep_rate": 0.8650793650793651,
+      "ambiguous_rate": 0.11170212765957446,
+      "margin_mean": 0.1834061224647659,
+      "margin_std": 1.964353084564209,
+      "margin_mean_clear": -1.1597391532208674,
+      "margin_mean_fire": 1.8463478923612644,
+      "margin_gap": 3.006087045582132
+    },
+    {
+      "name": "balanced_sep",
+      "phase1_epochs": 12,
+      "phase2_epochs": 12,
+      "phase2_alpha": 0.7,
+      "phase2_fn_penalty": 15.0,
+      "separation_weight": 0.35,
+      "separation_margin": 0.7,
+      "saliency_beta": 0.35,
+      "stable_clear_pfire": 0.4,
+      "stable_fire_pfire": 0.6,
+      "val_loss_final_only": 0.2576526490978051,
+      "val_acc_final_only": 0.9326241134751773,
+      "confusion_final_only": [
+        [
+          302,
+          10
+        ],
+        [
+          28,
+          224
+        ]
+      ],
+      "n_samples": 564,
+      "val_acc_glance_only": 0.8705673758865248,
+      "val_acc_band_routing": 0.9202127659574468,
+      "early_exit_rate_band": 0.4716312056737589,
+      "clear_stable_exit_rate": 0.8044871794871795,
+      "fire_stable_deep_rate": 0.8174603174603174,
+      "ambiguous_rate": 0.11347517730496454,
+      "margin_mean": -0.09068681753788752,
+      "margin_std": 2.037971019744873,
+      "margin_mean_clear": -1.4723878355983357,
+      "margin_mean_fire": 1.619990633394096,
+      "margin_gap": 3.0923784689924316
+    }
+  ]
+}

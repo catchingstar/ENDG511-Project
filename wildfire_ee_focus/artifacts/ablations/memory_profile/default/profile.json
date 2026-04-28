@@ -1,0 +1,92 @@
+{
+  "_meta": {
+    "device": "cuda",
+    "train_batch_size": 4,
+    "infer_batch_size": 1,
+    "repeats": 3,
+    "warmup": 2
+  },
+  "ghostnet_ee_parts": {
+    "weights_mib": 14.90384292602539,
+    "peak_train_vram_mib": 227.79622395833334,
+    "peak_train_vram_mib_max": 227.9111328125,
+    "peak_train_vram_mib_runs": [
+      227.56640625,
+      227.9111328125,
+      227.9111328125
+    ],
+    "activation_ub_mib": 24.05025863647461,
+    "activation_ub_mib_max": 24.05025863647461,
+    "activation_ub_mib_runs": [
+      24.05025863647461,
+      24.05025863647461,
+      24.05025863647461
+    ],
+    "early_forward_peak_mib": 38.9541015625,
+    "early_forward_peak_mib_max": 38.9541015625,
+    "early_forward_peak_mib_runs": [
+      38.9541015625,
+      38.9541015625,
+      38.9541015625
+    ],
+    "deep_forward_peak_mib": 38.9541015625,
+    "deep_forward_peak_mib_max": 38.9541015625,
+    "deep_forward_peak_mib_runs": [
+      38.9541015625,
+      38.9541015625,
+      38.9541015625
+    ],
+    "early_latency_ms_mean": 15.097166663811853,
+    "early_latency_ms_std": 0.5955728928423967,
+    "early_throughput_img_s": 66.23759426310208,
+    "early_latency_ms_runs": [
+      15.877400001045316,
+      14.43229999858886,
+      14.981799991801381
+    ],
+    "deep_latency_ms_mean": 30.68139999716853,
+    "deep_latency_ms_std": 2.360599232955602,
+    "deep_throughput_img_s": 32.59303682662089,
+    "deep_latency_ms_runs": [
+      29.235999973025173,
+      34.01020000455901,
+      28.79800001392141
+    ]
+  },
+  "ghostnet_100": {
+    "weights_mib": 14.892845153808594,
+    "forward_peak_mib": 54.06787109375,
+    "forward_peak_mib_max": 54.06787109375,
+    "forward_peak_mib_runs": [
+      54.06787109375,
+      54.06787109375,
+      54.06787109375
+    ],
+    "latency_ms_mean": 14.699733331023404,
+    "latency_ms_std": 0.25642111171214,
+    "throughput_img_s": 68.02844497114285,
+    "latency_ms_runs": [
+      14.784500002861023,
+      14.351999969221652,
+      14.96270002098754
+    ]
+  },
+  "mobilenetv3_large_100": {
+    "weights_mib": 16.03925323486328,
+    "forward_peak_mib": 57.0791015625,
+    "forward_peak_mib_max": 57.0791015625,
+    "forward_peak_mib_runs": [
+      57.0791015625,
+      57.0791015625,
+      57.0791015625
+    ],
+    "latency_ms_mean": 9.523000005477419,
+    "latency_ms_std": 0.4126253876894353,
+    "throughput_img_s": 105.00892569829068,
+    "latency_ms_runs": [
+      9.38160001533106,
+      9.103399992454797,
+      10.084000008646399
+    ]
+  }
+}

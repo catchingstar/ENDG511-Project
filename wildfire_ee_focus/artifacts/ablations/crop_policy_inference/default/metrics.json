@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_further.pt",
+    "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+    "device": "cuda",
+    "input_size": 128,
+    "crop_size": 112,
+    "crop_mode": "peak",
+    "split": "both",
+    "batch_size": 32
+  },
+  "results": {
+    "val": {
+      "crop_policy": {
+        "policy": "crop",
+        "val_loss": 0.10743731544708579,
+        "confusion": [
+          [
+            816,
+            25
+          ],
+          [
+            42,
+            715
+          ]
+        ],
+        "n_samples": 1598,
+        "acc": 0.958072590738423,
+        "fire_recall": 0.9445178335535006,
+        "fire_precision": 0.9662162162162162
+      },
+      "full_resize_policy": {
+        "policy": "full",
+        "val_loss": 0.11242742160771121,
+        "confusion": [
+          [
+            821,
+            20
+          ],
+          [
+            42,
+            715
+          ]
+        ],
+        "n_samples": 1598,
+        "acc": 0.9612015018773467,
+        "fire_recall": 0.9445178335535006,
+        "fire_precision": 0.9727891156462585
+      },
+      "delta_crop_minus_full": {
+        "acc": -0.0031289111389236623,
+        "fire_recall": 0.0,
+        "fire_precision": -0.006572899430042245,
+        "val_loss": -0.004990106160625424
+      }
+    },
+    "test": {
+      "crop_policy": {
+        "policy": "crop",
+        "val_loss": 0.07899442513541033,
+        "confusion": [
+          [
+            842,
+            17
+          ],
+          [
+            30,
+            748
+          ]
+        ],
+        "n_samples": 1637,
+        "acc": 0.9712889431887599,
+        "fire_recall": 0.961439588688946,
+        "fire_precision": 0.9777777777777777
+      },
+      "full_resize_policy": {
+        "policy": "full",
+        "val_loss": 0.07512453947985452,
+        "confusion": [
+          [
+            847,
+            12
+          ],
+          [
+            30,
+            748
+          ]
+        ],
+        "n_samples": 1637,
+        "acc": 0.9743433109346366,
+        "fire_recall": 0.961439588688946,
+        "fire_precision": 0.9842105263157894
+      },
+      "delta_crop_minus_full": {
+        "acc": -0.0030543677458766405,
+        "fire_recall": 0.0,
+        "fire_precision": -0.006432748538011679,
+        "val_loss": 0.0038698856555558075
+      }
+    }
+  }
+}

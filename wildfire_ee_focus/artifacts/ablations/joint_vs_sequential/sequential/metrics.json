@@ -1,0 +1,48 @@
+{
+  "val_loss": 0.24079537682288082,
+  "val_acc": 0.898936170212766,
+  "confusion": [
+    [
+      300,
+      12
+    ],
+    [
+      45,
+      207
+    ]
+  ],
+  "n_samples": 564,
+  "final_only": {
+    "val_loss": 0.24079537682288082,
+    "val_acc": 0.898936170212766,
+    "confusion": [
+      [
+        300,
+        12
+      ],
+      [
+        45,
+        207
+      ]
+    ],
+    "n_samples": 564
+  },
+  "ee_routing": {
+    "val_acc": 0.8918439716312057,
+    "exit_rate": 0.3262411347517731,
+    "confusion": [
+      [
+        280,
+        32
+      ],
+      [
+        29,
+        223
+      ]
+    ],
+    "n_samples": 564,
+    "threshold": 0.7
+  },
+  "ee_threshold": 0.7,
+  "training_budget_epochs": 10
+}

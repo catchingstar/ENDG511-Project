@@ -1,0 +1,527 @@
+{
+  "settings": {
+    "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\selected_forest",
+    "epochs": 4,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "ee_threshold": 0.7,
+    "ee_temperature": 1.0,
+    "saliency_mode": "activation",
+    "alphas": [
+      0.3,
+      0.35,
+      0.4,
+      0.5
+    ],
+    "saliency_betas": [
+      0.0,
+      0.1,
+      0.2,
+      0.35
+    ],
+    "saliency_gammas": [
+      3.0
+    ],
+    "prior_center_y": 0.58,
+    "prior_sigma_x": 0.28,
+    "prior_sigma_y": 0.22
+  },
+  "runs": [
+    {
+      "alpha": 0.3,
+      "saliency_beta": 0.0,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p3_sb0_sg3_activation",
+      "val_acc_final_only": 0.875,
+      "val_acc_ee_routing": 0.885,
+      "exit_rate": 0.365,
+      "confusion_final_only": [
+        [
+          90,
+          23
+        ],
+        [
+          2,
+          85
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          95,
+          18
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p3_sb0_sg3_activation"
+    },
+    {
+      "alpha": 0.3,
+      "saliency_beta": 0.1,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p3_sb0p1_sg3_activation",
+      "val_acc_final_only": 0.885,
+      "val_acc_ee_routing": 0.905,
+      "exit_rate": 0.365,
+      "confusion_final_only": [
+        [
+          93,
+          20
+        ],
+        [
+          3,
+          84
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          99,
+          14
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p3_sb0p1_sg3_activation"
+    },
+    {
+      "alpha": 0.3,
+      "saliency_beta": 0.2,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p3_sb0p2_sg3_activation",
+      "val_acc_final_only": 0.87,
+      "val_acc_ee_routing": 0.885,
+      "exit_rate": 0.395,
+      "confusion_final_only": [
+        [
+          91,
+          22
+        ],
+        [
+          4,
+          83
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          96,
+          17
+        ],
+        [
+          6,
+          81
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p3_sb0p2_sg3_activation"
+    },
+    {
+      "alpha": 0.3,
+      "saliency_beta": 0.35,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p3_sb0p35_sg3_activation",
+      "val_acc_final_only": 0.88,
+      "val_acc_ee_routing": 0.915,
+      "exit_rate": 0.4,
+      "confusion_final_only": [
+        [
+          95,
+          18
+        ],
+        [
+          6,
+          81
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          105,
+          8
+        ],
+        [
+          9,
+          78
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p3_sb0p35_sg3_activation"
+    },
+    {
+      "alpha": 0.35,
+      "saliency_beta": 0.0,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p35_sb0_sg3_activation",
+      "val_acc_final_only": 0.845,
+      "val_acc_ee_routing": 0.885,
+      "exit_rate": 0.39,
+      "confusion_final_only": [
+        [
+          90,
+          23
+        ],
+        [
+          8,
+          79
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          103,
+          10
+        ],
+        [
+          13,
+          74
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p35_sb0_sg3_activation"
+    },
+    {
+      "alpha": 0.35,
+      "saliency_beta": 0.1,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p35_sb0p1_sg3_activation",
+      "val_acc_final_only": 0.89,
+      "val_acc_ee_routing": 0.89,
+      "exit_rate": 0.39,
+      "confusion_final_only": [
+        [
+          91,
+          22
+        ],
+        [
+          0,
+          87
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          98,
+          15
+        ],
+        [
+          7,
+          80
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p35_sb0p1_sg3_activation"
+    },
+    {
+      "alpha": 0.35,
+      "saliency_beta": 0.2,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p35_sb0p2_sg3_activation",
+      "val_acc_final_only": 0.87,
+      "val_acc_ee_routing": 0.885,
+      "exit_rate": 0.395,
+      "confusion_final_only": [
+        [
+          91,
+          22
+        ],
+        [
+          4,
+          83
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          97,
+          16
+        ],
+        [
+          7,
+          80
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p35_sb0p2_sg3_activation"
+    },
+    {
+      "alpha": 0.35,
+      "saliency_beta": 0.35,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p35_sb0p35_sg3_activation",
+      "val_acc_final_only": 0.865,
+      "val_acc_ee_routing": 0.88,
+      "exit_rate": 0.38,
+      "confusion_final_only": [
+        [
+          89,
+          24
+        ],
+        [
+          3,
+          84
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          95,
+          18
+        ],
+        [
+          6,
+          81
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p35_sb0p35_sg3_activation"
+    },
+    {
+      "alpha": 0.4,
+      "saliency_beta": 0.0,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p4_sb0_sg3_activation",
+      "val_acc_final_only": 0.86,
+      "val_acc_ee_routing": 0.87,
+      "exit_rate": 0.385,
+      "confusion_final_only": [
+        [
+          90,
+          23
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          99,
+          14
+        ],
+        [
+          12,
+          75
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p4_sb0_sg3_activation"
+    },
+    {
+      "alpha": 0.4,
+      "saliency_beta": 0.1,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p4_sb0p1_sg3_activation",
+      "val_acc_final_only": 0.855,
+      "val_acc_ee_routing": 0.895,
+      "exit_rate": 0.38,
+      "confusion_final_only": [
+        [
+          89,
+          24
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          98,
+          15
+        ],
+        [
+          6,
+          81
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p4_sb0p1_sg3_activation"
+    },
+    {
+      "alpha": 0.4,
+      "saliency_beta": 0.2,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p4_sb0p2_sg3_activation",
+      "val_acc_final_only": 0.88,
+      "val_acc_ee_routing": 0.895,
+      "exit_rate": 0.4,
+      "confusion_final_only": [
+        [
+          90,
+          23
+        ],
+        [
+          1,
+          86
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          98,
+          15
+        ],
+        [
+          6,
+          81
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p4_sb0p2_sg3_activation"
+    },
+    {
+      "alpha": 0.4,
+      "saliency_beta": 0.35,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p4_sb0p35_sg3_activation",
+      "val_acc_final_only": 0.88,
+      "val_acc_ee_routing": 0.91,
+      "exit_rate": 0.355,
+      "confusion_final_only": [
+        [
+          92,
+          21
+        ],
+        [
+          3,
+          84
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          103,
+          10
+        ],
+        [
+          8,
+          79
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p4_sb0p35_sg3_activation"
+    },
+    {
+      "alpha": 0.5,
+      "saliency_beta": 0.0,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p5_sb0_sg3_activation",
+      "val_acc_final_only": 0.86,
+      "val_acc_ee_routing": 0.91,
+      "exit_rate": 0.4,
+      "confusion_final_only": [
+        [
+          92,
+          21
+        ],
+        [
+          7,
+          80
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          102,
+          11
+        ],
+        [
+          7,
+          80
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p5_sb0_sg3_activation"
+    },
+    {
+      "alpha": 0.5,
+      "saliency_beta": 0.1,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p5_sb0p1_sg3_activation",
+      "val_acc_final_only": 0.86,
+      "val_acc_ee_routing": 0.89,
+      "exit_rate": 0.385,
+      "confusion_final_only": [
+        [
+          87,
+          26
+        ],
+        [
+          2,
+          85
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          96,
+          17
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p5_sb0p1_sg3_activation"
+    },
+    {
+      "alpha": 0.5,
+      "saliency_beta": 0.2,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p5_sb0p2_sg3_activation",
+      "val_acc_final_only": 0.86,
+      "val_acc_ee_routing": 0.87,
+      "exit_rate": 0.385,
+      "confusion_final_only": [
+        [
+          89,
+          24
+        ],
+        [
+          4,
+          83
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          95,
+          18
+        ],
+        [
+          8,
+          79
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p5_sb0p2_sg3_activation"
+    },
+    {
+      "alpha": 0.5,
+      "saliency_beta": 0.35,
+      "saliency_gamma": 3.0,
+      "saliency_mode": "activation",
+      "tag": "a0p5_sb0p35_sg3_activation",
+      "val_acc_final_only": 0.885,
+      "val_acc_ee_routing": 0.885,
+      "exit_rate": 0.39,
+      "confusion_final_only": [
+        [
+          90,
+          23
+        ],
+        [
+          0,
+          87
+        ]
+      ],
+      "confusion_ee_routing": [
+        [
+          95,
+          18
+        ],
+        [
+          5,
+          82
+        ]
+      ],
+      "run_dir": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\artifacts\\ablations\\saliency_alpha_grid\\a0p5_sb0p35_sg3_activation"
+    }
+  ]
+}

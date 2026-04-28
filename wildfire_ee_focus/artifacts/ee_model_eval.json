@@ -1,0 +1,122 @@
+{
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model.pt",
+  "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+  "tau": 0.5,
+  "checkpoint_config": {
+    "input_size": 128,
+    "crop_size": 112,
+    "exit_after_inner_block": 4,
+    "ee_threshold": 0.5,
+    "alpha": 0.3,
+    "phase2_alpha": 0.4,
+    "saliency_beta": 0.35,
+    "fn_penalty": 10.0,
+    "phase2_fn_penalty": 15.0,
+    "phase2_separation_weight": 0.4,
+    "phase2_separation_margin": 0.75,
+    "backbone_lr": 0.0001,
+    "branch_lr": 0.0001,
+    "phase2_glance_adapter_lr": 5e-05,
+    "phase2_deep_branch_lr": 1e-06,
+    "exit_head_type": "dual_pool_mlp",
+    "exit_head_hidden_dim": 256
+  },
+  "splits": {
+    "val": {
+      "glance_only": {
+        "val_loss": 0.3521582992637859,
+        "val_acc": 0.8748435544430538,
+        "confusion": [
+          [
+            732,
+            109
+          ],
+          [
+            91,
+            666
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "final_only": {
+        "val_loss": 0.18591713520333414,
+        "val_acc": 0.9367959949937422,
+        "confusion": [
+          [
+            826,
+            15
+          ],
+          [
+            86,
+            671
+          ]
+        ],
+        "n_samples": 1598
+      },
+      "routed": {
+        "val_acc": 0.9123904881101377,
+        "exit_rate": 0.5150187734668336,
+        "confusion": [
+          [
+            823,
+            18
+          ],
+          [
+            122,
+            635
+          ]
+        ],
+        "n_samples": 1598,
+        "threshold": 0.5
+      }
+    },
+    "test": {
+      "glance_only": {
+        "val_loss": 0.341533564745688,
+        "val_acc": 0.8949297495418448,
+        "confusion": [
+          [
+            761,
+            98
+          ],
+          [
+            74,
+            704
+          ]
+        ],
+        "n_samples": 1637
+      },
+      "final_only": {
+        "val_loss": 0.16680512755082905,
+        "val_acc": 0.9468540012217471,
+        "confusion": [
+          [
+            851,
+            8
+          ],
+          [
+            79,
+            699
+          ]
+        ],
+        "n_samples": 1637
+      },
+      "routed": {
+        "val_acc": 0.9346365302382407,
+        "exit_rate": 0.5100794135613927,
+        "confusion": [
+          [
+            851,
+            8
+          ],
+          [
+            99,
+            679
+          ]
+        ],
+        "n_samples": 1637,
+        "threshold": 0.5
+      }
+    }
+  }
+}
