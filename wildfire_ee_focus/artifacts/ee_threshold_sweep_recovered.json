@@ -1,5 +1,5 @@
 {
-  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_deep_recovered.pt",
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_pruned.pt",
   "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
   "split": "test",
   "temperature": 1.0,
@@ -11,739 +11,2073 @@
     "input_size": 128,
     "crop_size": 112,
     "exit_after_inner_block": 4,
-    "ee_threshold": 0.5,
+    "ee_threshold": 0.6,
     "alpha": 0.3,
     "phase2_alpha": 0.4,
     "saliency_beta": 0.35,
     "fn_penalty": 10.0,
-    "phase2_fn_penalty": 15.0,
-    "phase2_separation_weight": 0.4,
+    "phase2_fn_penalty": 20.0,
+    "phase2_separation_weight": 0.6,
     "phase2_separation_margin": 0.75,
     "backbone_lr": 0.0001,
     "branch_lr": 0.0001,
     "phase2_glance_adapter_lr": 5e-05,
-    "phase2_deep_branch_lr": 1e-06,
-    "exit_head_type": "dual_pool_mlp",
+    "phase2_deep_branch_lr": 5e-07,
+    "exit_head_type": "dual_pool_mlp_no_norm",
     "exit_head_hidden_dim": 256,
+    "ee_extra_inner_blocks": 1,
     "continued_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model.pt",
     "continue_epochs": 10,
     "deep_path_recovery_from": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_further.pt",
     "deep_path_recovery_epochs": 15,
     "deep_path_recovery_lr": 5e-06,
+    "deep_path_last_blocks": 4,
     "frozen_for_deep_path_recovery": [
       "glance_backbone",
       "exit1",
       "saliency_head"
-    ]
+    ],
+    "pruning": {
+      "iteration": 1,
+      "prune_amount": 0.1,
+      "cumulative_prune_ratio_estimate": 0.09999999999999998,
+      "source": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\final_ee_model_deep_recovered_from_further.pt"
+    }
   },
   "checkpoint_calibration": {},
   "rows": [
     {
       "threshold": 0.3,
-      "val_acc": 0.9108124618204032,
-      "exit_rate": 0.6035430665852168,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.8100183262064753,
+      "exit_rate": 0.775198533903482,
+      "fire_recall": 0.6696658097686375,
       "confusion": [
         [
-          761,
-          98
+          805,
+          54
         ],
         [
-          48,
-          730
+          257,
+          521
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.305,
-      "val_acc": 0.9114233353695785,
-      "exit_rate": 0.6010995723885155,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.8100183262064753,
+      "exit_rate": 0.7684789248625534,
+      "fire_recall": 0.6696658097686375,
       "confusion": [
         [
-          762,
-          97
+          805,
+          54
         ],
         [
-          48,
-          730
+          257,
+          521
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.31,
-      "val_acc": 0.9114233353695785,
-      "exit_rate": 0.5974343310934637,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.8100183262064753,
+      "exit_rate": 0.7666463042150274,
+      "fire_recall": 0.6696658097686375,
       "confusion": [
         [
-          762,
-          97
+          805,
+          54
         ],
         [
-          48,
-          730
+          257,
+          521
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.315,
-      "val_acc": 0.9120342089187539,
-      "exit_rate": 0.5937690897984117,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.8106291997556506,
+      "exit_rate": 0.7635919364691509,
+      "fire_recall": 0.6683804627249358,
       "confusion": [
         [
-          763,
-          96
+          807,
+          52
         ],
         [
-          48,
-          730
+          258,
+          520
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.32,
-      "val_acc": 0.9144777031154551,
-      "exit_rate": 0.5876603543066585,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.811240073304826,
+      "exit_rate": 0.7599266951740989,
+      "fire_recall": 0.6683804627249358,
       "confusion": [
         [
-          767,
-          92
+          808,
+          51
         ],
         [
-          48,
-          730
+          258,
+          520
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.325,
-      "val_acc": 0.9156994502138057,
-      "exit_rate": 0.5821624923640807,
-      "fire_recall": 0.9383033419023136,
+      "val_acc": 0.811240073304826,
+      "exit_rate": 0.758094074526573,
+      "fire_recall": 0.6683804627249358,
       "confusion": [
         [
-          769,
-          90
+          808,
+          51
         ],
         [
-          48,
-          730
+          258,
+          520
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.33,
-      "val_acc": 0.9150885766646304,
-      "exit_rate": 0.579108124618204,
-      "fire_recall": 0.9370179948586118,
+      "val_acc": 0.8118509468540013,
+      "exit_rate": 0.7562614538790471,
+      "fire_recall": 0.6683804627249358,
       "confusion": [
         [
-          769,
-          90
+          809,
+          50
         ],
         [
-          49,
-          729
+          258,
+          520
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.335,
-      "val_acc": 0.916310323762981,
-      "exit_rate": 0.5748320097739767,
-      "fire_recall": 0.9370179948586118,
+      "val_acc": 0.8124618204031765,
+      "exit_rate": 0.7519853390348198,
+      "fire_recall": 0.6670951156812339,
       "confusion": [
         [
-          771,
-          88
+          811,
+          48
         ],
         [
-          49,
-          729
+          259,
+          519
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.34,
-      "val_acc": 0.916310323762981,
-      "exit_rate": 0.5693341478313989,
-      "fire_recall": 0.9370179948586118,
-      "confusion": [
-        [
-          771,
-          88
-        ],
-        [
-          49,
-          729
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.345,
-      "val_acc": 0.916310323762981,
-      "exit_rate": 0.5675015271838729,
-      "fire_recall": 0.9370179948586118,
-      "confusion": [
-        [
-          771,
-          88
-        ],
-        [
-          49,
-          729
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.35,
-      "val_acc": 0.9175320708613317,
-      "exit_rate": 0.5650580329871716,
-      "fire_recall": 0.9370179948586118,
-      "confusion": [
-        [
-          773,
-          86
-        ],
-        [
-          49,
-          729
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.355,
-      "val_acc": 0.9175320708613317,
-      "exit_rate": 0.5626145387904704,
-      "fire_recall": 0.9370179948586118,
-      "confusion": [
-        [
-          773,
-          86
-        ],
-        [
-          49,
-          729
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.36,
-      "val_acc": 0.9193646915088577,
-      "exit_rate": 0.5583384239462431,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          777,
-          82
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.365,
-      "val_acc": 0.9205864386072083,
-      "exit_rate": 0.5552840562003665,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          779,
-          80
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.37,
-      "val_acc": 0.9230299328039095,
-      "exit_rate": 0.5497861942577886,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          783,
-          76
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.375,
-      "val_acc": 0.9236408063530849,
-      "exit_rate": 0.5461209529627367,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          784,
-          75
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.38,
-      "val_acc": 0.9242516799022602,
-      "exit_rate": 0.5436774587660355,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          785,
-          74
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.385,
-      "val_acc": 0.9248625534514355,
-      "exit_rate": 0.5400122174709835,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          786,
-          73
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.39,
-      "val_acc": 0.9248625534514355,
-      "exit_rate": 0.5381795968234575,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          786,
-          73
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.395,
-      "val_acc": 0.9260843005497862,
-      "exit_rate": 0.5357361026267563,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          788,
-          71
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.4,
-      "val_acc": 0.9254734270006109,
-      "exit_rate": 0.5345143555284056,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          788,
-          71
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.405,
-      "val_acc": 0.9260843005497862,
-      "exit_rate": 0.5326817348808797,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          789,
-          70
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.41,
-      "val_acc": 0.9266951740989615,
-      "exit_rate": 0.5308491142333537,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          790,
-          69
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.415,
-      "val_acc": 0.9279169211973122,
-      "exit_rate": 0.5284056200366524,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          792,
-          67
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.42,
-      "val_acc": 0.9303604153940135,
-      "exit_rate": 0.5241295051924252,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          796,
-          63
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.425,
-      "val_acc": 0.931582162492364,
-      "exit_rate": 0.5204642638973732,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          798,
-          61
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.43,
-      "val_acc": 0.9346365302382407,
-      "exit_rate": 0.5149664019547954,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          803,
-          56
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.435,
-      "val_acc": 0.9364691508857667,
-      "exit_rate": 0.5113011606597434,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          806,
-          53
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.44,
-      "val_acc": 0.938912645082468,
-      "exit_rate": 0.5088576664630422,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          810,
-          49
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.445,
-      "val_acc": 0.9395235186316433,
-      "exit_rate": 0.5064141722663409,
-      "fire_recall": 0.9331619537275064,
+      "val_acc": 0.8130726939523518,
+      "exit_rate": 0.7458766035430666,
+      "fire_recall": 0.6670951156812339,
       "confusion": [
         [
           812,
           47
         ],
         [
-          52,
-          726
+          259,
+          519
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.45,
-      "val_acc": 0.9401343921808186,
-      "exit_rate": 0.5027489309712889,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.345,
+      "val_acc": 0.8136835675015271,
+      "exit_rate": 0.7416004886988393,
+      "fire_recall": 0.6670951156812339,
       "confusion": [
         [
-          814,
-          45
+          813,
+          46
         ],
         [
-          53,
-          725
+          259,
+          519
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.455,
-      "val_acc": 0.9431887599266952,
-      "exit_rate": 0.499083689676237,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.35,
+      "val_acc": 0.8149053145998778,
+      "exit_rate": 0.7361026267562615,
+      "fire_recall": 0.6670951156812339,
+      "confusion": [
+        [
+          815,
+          44
+        ],
+        [
+          259,
+          519
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.355,
+      "val_acc": 0.8149053145998778,
+      "exit_rate": 0.7330482590103848,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          816,
+          43
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.36,
+      "val_acc": 0.8161270616982285,
+      "exit_rate": 0.7299938912645082,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          818,
+          41
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.365,
+      "val_acc": 0.8161270616982285,
+      "exit_rate": 0.7281612706169823,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          818,
+          41
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.37,
+      "val_acc": 0.8167379352474038,
+      "exit_rate": 0.725717776420281,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
           819,
           40
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.46,
-      "val_acc": 0.9456322541233965,
-      "exit_rate": 0.49480757483200977,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.375,
+      "val_acc": 0.8185705558949298,
+      "exit_rate": 0.7226634086744044,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
-          823,
-          36
+          822,
+          37
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.465,
-      "val_acc": 0.9468540012217471,
-      "exit_rate": 0.49297495418448384,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.38,
+      "val_acc": 0.8197923029932804,
+      "exit_rate": 0.7189981673793525,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          824,
+          35
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.385,
+      "val_acc": 0.8204031765424558,
+      "exit_rate": 0.7153329260843005,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
           825,
           34
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.47,
-      "val_acc": 0.9486866218692731,
-      "exit_rate": 0.48930971288943187,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.39,
+      "val_acc": 0.8216249236408063,
+      "exit_rate": 0.710445937690898,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          827,
+          32
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.395,
+      "val_acc": 0.8222357971899816,
+      "exit_rate": 0.7055589492974954,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
           828,
           31
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.475,
-      "val_acc": 0.9499083689676237,
-      "exit_rate": 0.48747709224190594,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.4,
+      "val_acc": 0.822846670739157,
+      "exit_rate": 0.7037263286499694,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
-          830,
-          29
+          829,
+          30
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.48,
-      "val_acc": 0.9517409896151496,
-      "exit_rate": 0.4844227244960293,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.405,
+      "val_acc": 0.822846670739157,
+      "exit_rate": 0.6988393402565669,
+      "fire_recall": 0.6658097686375322,
       "confusion": [
         [
-          833,
-          26
+          829,
+          30
         ],
         [
-          53,
-          725
+          260,
+          518
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.485,
-      "val_acc": 0.9535736102626756,
-      "exit_rate": 0.48197923029932804,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.41,
+      "val_acc": 0.8246792913866829,
+      "exit_rate": 0.6939523518631643,
+      "fire_recall": 0.6658097686375322,
+      "confusion": [
+        [
+          832,
+          27
+        ],
+        [
+          260,
+          518
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.415,
+      "val_acc": 0.8252901649358583,
+      "exit_rate": 0.6890653634697618,
+      "fire_recall": 0.6645244215938303,
+      "confusion": [
+        [
+          834,
+          25
+        ],
+        [
+          261,
+          517
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.42,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.6878436163714111,
+      "fire_recall": 0.6645244215938303,
+      "confusion": [
+        [
+          835,
+          24
+        ],
+        [
+          261,
+          517
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.425,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.6860109957238851,
+      "fire_recall": 0.6645244215938303,
+      "confusion": [
+        [
+          835,
+          24
+        ],
+        [
+          261,
+          517
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.43,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.681734880879658,
+      "fire_recall": 0.6645244215938303,
+      "confusion": [
+        [
+          835,
+          24
+        ],
+        [
+          261,
+          517
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.435,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.67623701893708,
+      "fire_recall": 0.6632390745501285,
       "confusion": [
         [
           836,
           23
         ],
         [
-          53,
-          725
+          262,
+          516
         ]
       ],
       "n_samples": 1637
     },
     {
-      "threshold": 0.49,
-      "val_acc": 0.9578497251069029,
-      "exit_rate": 0.4777031154551008,
-      "fire_recall": 0.9318766066838047,
+      "threshold": 0.44,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.6725717776420281,
+      "fire_recall": 0.6632390745501285,
+      "confusion": [
+        [
+          836,
+          23
+        ],
+        [
+          262,
+          516
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.445,
+      "val_acc": 0.8265119120342089,
+      "exit_rate": 0.6682956627978008,
+      "fire_recall": 0.6619537275064268,
+      "confusion": [
+        [
+          838,
+          21
+        ],
+        [
+          263,
+          515
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.45,
+      "val_acc": 0.8259010384850336,
+      "exit_rate": 0.6658521686010995,
+      "fire_recall": 0.6606683804627249,
+      "confusion": [
+        [
+          838,
+          21
+        ],
+        [
+          264,
+          514
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.455,
+      "val_acc": 0.8271227855833843,
+      "exit_rate": 0.6597434331093464,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          841,
+          18
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.46,
+      "val_acc": 0.8277336591325596,
+      "exit_rate": 0.6585216860109957,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          842,
+          17
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.465,
+      "val_acc": 0.8277336591325596,
+      "exit_rate": 0.657299938912645,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          842,
+          17
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.47,
+      "val_acc": 0.8283445326817349,
+      "exit_rate": 0.6548564447159438,
+      "fire_recall": 0.6593830334190232,
       "confusion": [
         [
           843,
           16
         ],
         [
-          53,
-          725
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.475,
+      "val_acc": 0.8289554062309102,
+      "exit_rate": 0.6530238240684179,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          844,
+          15
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.48,
+      "val_acc": 0.8307880268784361,
+      "exit_rate": 0.6469150885766646,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.485,
+      "val_acc": 0.8307880268784361,
+      "exit_rate": 0.6432498472816127,
+      "fire_recall": 0.6593830334190232,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          265,
+          513
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.49,
+      "val_acc": 0.8307880268784361,
+      "exit_rate": 0.6395846059865608,
+      "fire_recall": 0.6580976863753213,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          266,
+          512
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.495,
-      "val_acc": 0.9596823457544288,
-      "exit_rate": 0.4746487477092242,
-      "fire_recall": 0.9318766066838047,
+      "val_acc": 0.8332315210751374,
+      "exit_rate": 0.6340867440439829,
+      "fire_recall": 0.6580976863753213,
       "confusion": [
         [
-          846,
-          13
+          852,
+          7
         ],
         [
-          53,
-          725
+          266,
+          512
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.5,
-      "val_acc": 0.9621258399511301,
-      "exit_rate": 0.46976175931582165,
-      "fire_recall": 0.9318766066838047,
+      "val_acc": 0.8332315210751374,
+      "exit_rate": 0.6310323762981063,
+      "fire_recall": 0.6580976863753213,
       "confusion": [
         [
-          850,
-          9
+          852,
+          7
         ],
         [
-          53,
-          725
+          266,
+          512
         ]
       ],
       "n_samples": 1637
     },
     {
       "threshold": 0.505,
-      "val_acc": 0.9621258399511301,
-      "exit_rate": 0.4648747709224191,
-      "fire_recall": 0.9318766066838047,
+      "val_acc": 0.8375076359193647,
+      "exit_rate": 0.6255345143555284,
+      "fire_recall": 0.6670951156812339,
+      "confusion": [
+        [
+          852,
+          7
+        ],
+        [
+          259,
+          519
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.51,
+      "val_acc": 0.8399511301160659,
+      "exit_rate": 0.6224801466096518,
+      "fire_recall": 0.6722365038560412,
+      "confusion": [
+        [
+          852,
+          7
+        ],
+        [
+          255,
+          523
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.515,
+      "val_acc": 0.8448381185094685,
+      "exit_rate": 0.6157605375687233,
+      "fire_recall": 0.6825192802056556,
+      "confusion": [
+        [
+          852,
+          7
+        ],
+        [
+          247,
+          531
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.52,
+      "val_acc": 0.8497251069028711,
+      "exit_rate": 0.6090409285277948,
+      "fire_recall": 0.6928020565552699,
+      "confusion": [
+        [
+          852,
+          7
+        ],
+        [
+          239,
+          539
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.525,
+      "val_acc": 0.8521686010995724,
+      "exit_rate": 0.6059865607819181,
+      "fire_recall": 0.6979434447300771,
+      "confusion": [
+        [
+          852,
+          7
+        ],
+        [
+          235,
+          543
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.53,
+      "val_acc": 0.8540012217470984,
+      "exit_rate": 0.599877825290165,
+      "fire_recall": 0.7043701799485861,
       "confusion": [
         [
           850,
           9
+        ],
+        [
+          230,
+          548
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.535,
+      "val_acc": 0.8564447159437997,
+      "exit_rate": 0.5974343310934637,
+      "fire_recall": 0.7095115681233933,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          226,
+          552
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.54,
+      "val_acc": 0.8576664630421503,
+      "exit_rate": 0.5949908368967624,
+      "fire_recall": 0.712082262210797,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          224,
+          554
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.545,
+      "val_acc": 0.8582773365913255,
+      "exit_rate": 0.5931582162492364,
+      "fire_recall": 0.7133676092544987,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          223,
+          555
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.55,
+      "val_acc": 0.8594990836896762,
+      "exit_rate": 0.5894929749541845,
+      "fire_recall": 0.7159383033419023,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          221,
+          557
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.555,
+      "val_acc": 0.8631643249847282,
+      "exit_rate": 0.5846059865607819,
+      "fire_recall": 0.7236503856041131,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          215,
+          563
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.56,
+      "val_acc": 0.8649969456322542,
+      "exit_rate": 0.5815516188149054,
+      "fire_recall": 0.7275064267352185,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          212,
+          566
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.565,
+      "val_acc": 0.8674404398289554,
+      "exit_rate": 0.5772755039706781,
+      "fire_recall": 0.7326478149100257,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          208,
+          570
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.57,
+      "val_acc": 0.8711056811240073,
+      "exit_rate": 0.5717776420281002,
+      "fire_recall": 0.7403598971722365,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          202,
+          576
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.575,
+      "val_acc": 0.8729383017715333,
+      "exit_rate": 0.5681124007330483,
+      "fire_recall": 0.7442159383033419,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          199,
+          579
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.58,
+      "val_acc": 0.8753817959682346,
+      "exit_rate": 0.5638362858888211,
+      "fire_recall": 0.7493573264781491,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          195,
+          583
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.585,
+      "val_acc": 0.8766035430665852,
+      "exit_rate": 0.5601710445937691,
+      "fire_recall": 0.7519280205655527,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          193,
+          585
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.59,
+      "val_acc": 0.8784361637141112,
+      "exit_rate": 0.5540623091020159,
+      "fire_recall": 0.7557840616966581,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          190,
+          588
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.595,
+      "val_acc": 0.8802687843616371,
+      "exit_rate": 0.550397067806964,
+      "fire_recall": 0.7596401028277635,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          187,
+          591
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.6,
+      "val_acc": 0.8808796579108125,
+      "exit_rate": 0.5473427000610873,
+      "fire_recall": 0.7609254498714653,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          186,
+          592
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.605,
+      "val_acc": 0.8845448992058644,
+      "exit_rate": 0.5418448381185095,
+      "fire_recall": 0.7686375321336761,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          180,
+          598
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.61,
+      "val_acc": 0.8869883934025656,
+      "exit_rate": 0.5387904703726328,
+      "fire_recall": 0.7737789203084833,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          176,
+          602
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.615,
+      "val_acc": 0.889431887599267,
+      "exit_rate": 0.5345143555284056,
+      "fire_recall": 0.7789203084832905,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          172,
+          606
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.62,
+      "val_acc": 0.8937080024434942,
+      "exit_rate": 0.5259621258399512,
+      "fire_recall": 0.787917737789203,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          165,
+          613
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.625,
+      "val_acc": 0.8967623701893708,
+      "exit_rate": 0.5204642638973732,
+      "fire_recall": 0.794344473007712,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          160,
+          618
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.63,
+      "val_acc": 0.8979841172877214,
+      "exit_rate": 0.5155772755039707,
+      "fire_recall": 0.7969151670951157,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          158,
+          620
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.635,
+      "val_acc": 0.8985949908368968,
+      "exit_rate": 0.5082467929138669,
+      "fire_recall": 0.7982005141388174,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          157,
+          621
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.64,
+      "val_acc": 0.9004276114844227,
+      "exit_rate": 0.5033598045204642,
+      "fire_recall": 0.8020565552699229,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          154,
+          624
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.645,
+      "val_acc": 0.9016493585827734,
+      "exit_rate": 0.49969456322541234,
+      "fire_recall": 0.8046272493573264,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          152,
+          626
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.65,
+      "val_acc": 0.9022602321319487,
+      "exit_rate": 0.49664019547953575,
+      "fire_recall": 0.8059125964010283,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          151,
+          627
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.655,
+      "val_acc": 0.9022602321319487,
+      "exit_rate": 0.49297495418448384,
+      "fire_recall": 0.8059125964010283,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          151,
+          627
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.66,
+      "val_acc": 0.9034819792302994,
+      "exit_rate": 0.4868662186927306,
+      "fire_recall": 0.8084832904884319,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          149,
+          629
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.665,
+      "val_acc": 0.9053145998778253,
+      "exit_rate": 0.4807574832009774,
+      "fire_recall": 0.8123393316195373,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          146,
+          632
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.67,
+      "val_acc": 0.9077580940745266,
+      "exit_rate": 0.47342700061087356,
+      "fire_recall": 0.8174807197943444,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          142,
+          636
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.675,
+      "val_acc": 0.9108124618204032,
+      "exit_rate": 0.46731826511912034,
+      "fire_recall": 0.8239074550128535,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          137,
+          641
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.68,
+      "val_acc": 0.9138668295662797,
+      "exit_rate": 0.4612095296273671,
+      "fire_recall": 0.8303341902313625,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          132,
+          646
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.685,
+      "val_acc": 0.9144777031154551,
+      "exit_rate": 0.45510079413561394,
+      "fire_recall": 0.8316195372750642,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          131,
+          647
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.69,
+      "val_acc": 0.916310323762981,
+      "exit_rate": 0.44777031154551006,
+      "fire_recall": 0.8354755784061697,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          128,
+          650
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.695,
+      "val_acc": 0.9187538179596824,
+      "exit_rate": 0.44043982895540623,
+      "fire_recall": 0.8406169665809768,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          124,
+          654
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.7,
+      "val_acc": 0.9211973121563837,
+      "exit_rate": 0.4324984728161271,
+      "fire_recall": 0.8457583547557841,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          120,
+          658
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.705,
+      "val_acc": 0.9230299328039095,
+      "exit_rate": 0.4257788637751985,
+      "fire_recall": 0.8496143958868895,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          117,
+          661
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.71,
+      "val_acc": 0.9236408063530849,
+      "exit_rate": 0.41905925473427,
+      "fire_recall": 0.8508997429305912,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          116,
+          662
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.715,
+      "val_acc": 0.9260843005497862,
+      "exit_rate": 0.41356139279169213,
+      "fire_recall": 0.8560411311053985,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          112,
+          666
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.72,
+      "val_acc": 0.9279169211973122,
+      "exit_rate": 0.40867440439828956,
+      "fire_recall": 0.8598971722365039,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          109,
+          669
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.725,
+      "val_acc": 0.9291386682956628,
+      "exit_rate": 0.403787416004887,
+      "fire_recall": 0.8624678663239075,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          107,
+          671
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.73,
+      "val_acc": 0.9321930360415394,
+      "exit_rate": 0.39584605986560784,
+      "fire_recall": 0.8688946015424165,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          102,
+          676
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.735,
+      "val_acc": 0.9340256566890653,
+      "exit_rate": 0.39034819792302994,
+      "fire_recall": 0.8727506426735219,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          99,
+          679
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.74,
+      "val_acc": 0.9346365302382407,
+      "exit_rate": 0.3836285888821014,
+      "fire_recall": 0.8740359897172236,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          98,
+          680
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.745,
+      "val_acc": 0.9364691508857667,
+      "exit_rate": 0.373243738546121,
+      "fire_recall": 0.877892030848329,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          95,
+          683
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.75,
+      "val_acc": 0.938912645082468,
+      "exit_rate": 0.3665241295051924,
+      "fire_recall": 0.8830334190231363,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          91,
+          687
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.755,
+      "val_acc": 0.9419670128283445,
+      "exit_rate": 0.3555284056200366,
+      "fire_recall": 0.8894601542416453,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          86,
+          692
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.76,
+      "val_acc": 0.9431887599266952,
+      "exit_rate": 0.34941967012828345,
+      "fire_recall": 0.8920308483290489,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          84,
+          694
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.765,
+      "val_acc": 0.9431887599266952,
+      "exit_rate": 0.34331093463653023,
+      "fire_recall": 0.8920308483290489,
+      "confusion": [
+        [
+          850,
+          9
+        ],
+        [
+          84,
+          694
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.77,
+      "val_acc": 0.9450213805742211,
+      "exit_rate": 0.33659132559560173,
+      "fire_recall": 0.897172236503856,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          80,
+          698
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.775,
+      "val_acc": 0.9456322541233965,
+      "exit_rate": 0.3286499694563225,
+      "fire_recall": 0.8984575835475579,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          79,
+          699
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.78,
+      "val_acc": 0.9468540012217471,
+      "exit_rate": 0.32376298106291995,
+      "fire_recall": 0.9010282776349614,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          77,
+          701
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.785,
+      "val_acc": 0.9468540012217471,
+      "exit_rate": 0.31704337202199145,
+      "fire_recall": 0.9023136246786633,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          76,
+          702
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.79,
+      "val_acc": 0.9480757483200978,
+      "exit_rate": 0.30604764813683566,
+      "fire_recall": 0.903598971722365,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          75,
+          703
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.795,
+      "val_acc": 0.9492974954184484,
+      "exit_rate": 0.2974954184483812,
+      "fire_recall": 0.9061696658097687,
+      "confusion": [
+        [
+          849,
+          10
+        ],
+        [
+          73,
+          705
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.8,
+      "val_acc": 0.9486866218692731,
+      "exit_rate": 0.29321930360415394,
+      "fire_recall": 0.9061696658097687,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          73,
+          705
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.805,
+      "val_acc": 0.9486866218692731,
+      "exit_rate": 0.2871105681124007,
+      "fire_recall": 0.9061696658097687,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          73,
+          705
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.81,
+      "val_acc": 0.950519242516799,
+      "exit_rate": 0.2779474648747709,
+      "fire_recall": 0.910025706940874,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          70,
+          708
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.815,
+      "val_acc": 0.9517409896151496,
+      "exit_rate": 0.2706169822846671,
+      "fire_recall": 0.9125964010282777,
+      "confusion": [
+        [
+          848,
+          11
+        ],
+        [
+          68,
+          710
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.82,
+      "val_acc": 0.9511301160659743,
+      "exit_rate": 0.2681734880879658,
+      "fire_recall": 0.9125964010282777,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          68,
+          710
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.825,
+      "val_acc": 0.9517409896151496,
+      "exit_rate": 0.2620647525962126,
+      "fire_recall": 0.9138817480719794,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          67,
+          711
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.83,
+      "val_acc": 0.952351863164325,
+      "exit_rate": 0.25717776420281,
+      "fire_recall": 0.9151670951156813,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          66,
+          712
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.835,
+      "val_acc": 0.9535736102626756,
+      "exit_rate": 0.2480146609651802,
+      "fire_recall": 0.9177377892030848,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          64,
+          714
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.84,
+      "val_acc": 0.9554062309102016,
+      "exit_rate": 0.24068417837507636,
+      "fire_recall": 0.9215938303341902,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          61,
+          717
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.845,
+      "val_acc": 0.9566279780085523,
+      "exit_rate": 0.2333536957849725,
+      "fire_recall": 0.9241645244215938,
+      "confusion": [
+        [
+          847,
+          12
+        ],
+        [
+          59,
+          719
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.85,
+      "val_acc": 0.9560171044593769,
+      "exit_rate": 0.22602321319486865,
+      "fire_recall": 0.9241645244215938,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          59,
+          719
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.855,
+      "val_acc": 0.9560171044593769,
+      "exit_rate": 0.21747098350641417,
+      "fire_recall": 0.9241645244215938,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          59,
+          719
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.86,
+      "val_acc": 0.9560171044593769,
+      "exit_rate": 0.21075137446548564,
+      "fire_recall": 0.9241645244215938,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          59,
+          719
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.865,
+      "val_acc": 0.9572388515577276,
+      "exit_rate": 0.20219914477703116,
+      "fire_recall": 0.9267352185089974,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          57,
+          721
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.87,
+      "val_acc": 0.9572388515577276,
+      "exit_rate": 0.19609040928527796,
+      "fire_recall": 0.9267352185089974,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          57,
+          721
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.875,
+      "val_acc": 0.9578497251069029,
+      "exit_rate": 0.18631643249847282,
+      "fire_recall": 0.9280205655526992,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          56,
+          722
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.88,
+      "val_acc": 0.9578497251069029,
+      "exit_rate": 0.17470983506414173,
+      "fire_recall": 0.9280205655526992,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          56,
+          722
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.885,
+      "val_acc": 0.9578497251069029,
+      "exit_rate": 0.16737935247403787,
+      "fire_recall": 0.9280205655526992,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          56,
+          722
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.89,
+      "val_acc": 0.9578497251069029,
+      "exit_rate": 0.1588271227855834,
+      "fire_recall": 0.9280205655526992,
+      "confusion": [
+        [
+          846,
+          13
+        ],
+        [
+          56,
+          722
+        ]
+      ],
+      "n_samples": 1637
+    },
+    {
+      "threshold": 0.895,
+      "val_acc": 0.9596823457544288,
+      "exit_rate": 0.1508857666463042,
+      "fire_recall": 0.9318766066838047,
+      "confusion": [
+        [
+          846,
+          13
         ],
         [
           53,
@@ -753,1344 +2087,18 @@
       "n_samples": 1637
     },
     {
-      "threshold": 0.51,
-      "val_acc": 0.9627367135003054,
-      "exit_rate": 0.46182040317654244,
-      "fire_recall": 0.9331619537275064,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          52,
-          726
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.515,
-      "val_acc": 0.9633475870494808,
-      "exit_rate": 0.45876603543066585,
-      "fire_recall": 0.9344473007712082,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          51,
-          727
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.52,
-      "val_acc": 0.9639584605986561,
-      "exit_rate": 0.4575442883323152,
-      "fire_recall": 0.9357326478149101,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          50,
-          728
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.525,
-      "val_acc": 0.9657910812461821,
-      "exit_rate": 0.4526572999389126,
-      "fire_recall": 0.9395886889460154,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          47,
-          731
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.53,
-      "val_acc": 0.9670128283445327,
-      "exit_rate": 0.4508246792913867,
-      "fire_recall": 0.9421593830334191,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          45,
-          733
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.535,
-      "val_acc": 0.9670128283445327,
-      "exit_rate": 0.4453268173488088,
-      "fire_recall": 0.9421593830334191,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          45,
-          733
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.54,
-      "val_acc": 0.9682345754428833,
-      "exit_rate": 0.4422724496029322,
-      "fire_recall": 0.9447300771208226,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          43,
-          735
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.545,
-      "val_acc": 0.9688454489920586,
-      "exit_rate": 0.437996334758705,
-      "fire_recall": 0.9460154241645244,
-      "confusion": [
-        [
-          850,
-          9
-        ],
-        [
-          42,
-          736
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.55,
-      "val_acc": 0.9688454489920586,
-      "exit_rate": 0.434331093463653,
-      "fire_recall": 0.9473007712082262,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          41,
-          737
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.555,
-      "val_acc": 0.9688454489920586,
-      "exit_rate": 0.4306658521686011,
-      "fire_recall": 0.9473007712082262,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          41,
-          737
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.56,
-      "val_acc": 0.9688454489920586,
-      "exit_rate": 0.42944410507025044,
-      "fire_recall": 0.9473007712082262,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          41,
-          737
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.565,
-      "val_acc": 0.9694563225412339,
-      "exit_rate": 0.42638973732437385,
-      "fire_recall": 0.9485861182519281,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          40,
-          738
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.57,
-      "val_acc": 0.9700671960904093,
-      "exit_rate": 0.42272449602932194,
-      "fire_recall": 0.9498714652956298,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          39,
-          739
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.575,
-      "val_acc": 0.9706780696395846,
-      "exit_rate": 0.41722663408674404,
-      "fire_recall": 0.9511568123393316,
-      "confusion": [
-        [
-          849,
-          10
-        ],
-        [
-          38,
-          740
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.58,
-      "val_acc": 0.9706780696395846,
-      "exit_rate": 0.41356139279169213,
-      "fire_recall": 0.9524421593830334,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          37,
-          741
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.585,
-      "val_acc": 0.9706780696395846,
-      "exit_rate": 0.41172877214416614,
-      "fire_recall": 0.9524421593830334,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          37,
-          741
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.59,
-      "val_acc": 0.9718998167379352,
-      "exit_rate": 0.405620036652413,
-      "fire_recall": 0.9550128534704371,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          35,
-          743
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.595,
-      "val_acc": 0.9731215638362859,
-      "exit_rate": 0.4001221747098351,
-      "fire_recall": 0.9575835475578406,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          33,
-          745
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.6,
-      "val_acc": 0.9737324373854612,
-      "exit_rate": 0.39584605986560784,
-      "fire_recall": 0.9588688946015425,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          32,
-          746
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.605,
-      "val_acc": 0.9737324373854612,
-      "exit_rate": 0.3921808185705559,
-      "fire_recall": 0.9588688946015425,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          32,
-          746
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.61,
-      "val_acc": 0.9737324373854612,
-      "exit_rate": 0.386682956627978,
-      "fire_recall": 0.9588688946015425,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          32,
-          746
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.615,
-      "val_acc": 0.9737324373854612,
-      "exit_rate": 0.3842394624312767,
-      "fire_recall": 0.9588688946015425,
-      "confusion": [
-        [
-          848,
-          11
-        ],
-        [
-          32,
-          746
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.62,
-      "val_acc": 0.9731215638362859,
-      "exit_rate": 0.3805742211362248,
-      "fire_recall": 0.9588688946015425,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          32,
-          746
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.625,
-      "val_acc": 0.9743433109346366,
-      "exit_rate": 0.3775198533903482,
-      "fire_recall": 0.961439588688946,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          30,
-          748
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.63,
-      "val_acc": 0.9749541844838119,
-      "exit_rate": 0.37263286499694565,
-      "fire_recall": 0.9627249357326478,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          29,
-          749
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.635,
-      "val_acc": 0.9749541844838119,
-      "exit_rate": 0.369578497251069,
-      "fire_recall": 0.9627249357326478,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          29,
-          749
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.64,
-      "val_acc": 0.9755650580329872,
-      "exit_rate": 0.36346976175931583,
-      "fire_recall": 0.9640102827763496,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          28,
-          750
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.645,
-      "val_acc": 0.9755650580329872,
-      "exit_rate": 0.3604153940134392,
-      "fire_recall": 0.9640102827763496,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          28,
-          750
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.65,
-      "val_acc": 0.9755650580329872,
-      "exit_rate": 0.35797189981673794,
-      "fire_recall": 0.9640102827763496,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          28,
-          750
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.655,
-      "val_acc": 0.9755650580329872,
-      "exit_rate": 0.3536957849725107,
-      "fire_recall": 0.9640102827763496,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          28,
-          750
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.66,
-      "val_acc": 0.9755650580329872,
-      "exit_rate": 0.34941967012828345,
-      "fire_recall": 0.9640102827763496,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          28,
-          750
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.665,
-      "val_acc": 0.9761759315821625,
-      "exit_rate": 0.3445326817348809,
-      "fire_recall": 0.9652956298200515,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          27,
-          751
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.67,
-      "val_acc": 0.9761759315821625,
-      "exit_rate": 0.34025656689065364,
-      "fire_recall": 0.9652956298200515,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          27,
-          751
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.675,
-      "val_acc": 0.9761759315821625,
-      "exit_rate": 0.3359804520464264,
-      "fire_recall": 0.9652956298200515,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          27,
-          751
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.68,
-      "val_acc": 0.9761759315821625,
-      "exit_rate": 0.32926084300549785,
-      "fire_recall": 0.9652956298200515,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          27,
-          751
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.685,
-      "val_acc": 0.9761759315821625,
-      "exit_rate": 0.32559560171044594,
-      "fire_recall": 0.9652956298200515,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          27,
-          751
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.69,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.32070861331704337,
-      "fire_recall": 0.967866323907455,
-      "confusion": [
-        [
-          847,
-          12
-        ],
-        [
-          25,
-          753
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.695,
-      "val_acc": 0.9767868051313379,
-      "exit_rate": 0.31093463653023823,
-      "fire_recall": 0.967866323907455,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          25,
-          753
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.7,
-      "val_acc": 0.9767868051313379,
-      "exit_rate": 0.30788026878436164,
-      "fire_recall": 0.967866323907455,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          25,
-          753
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.705,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.3029932803909591,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.71,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.29871716554673183,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.715,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.29016493585827735,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.72,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2871105681124007,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.725,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2840562003665241,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.73,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2797800855222969,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.735,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.274282223579719,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.74,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.27000610873549175,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.745,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2638973732437385,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.75,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2596212583995113,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.755,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2547342700061087,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.76,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2480146609651802,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.765,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.24251679902260231,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.77,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.23457544288332316,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.775,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.23213194868662188,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.78,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.22541233964569335,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.785,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.21991447770311545,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.79,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2125839951130116,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.795,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2064752596212584,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.8,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2034208918753818,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.805,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.2003665241295052,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.81,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.19670128283445326,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.815,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.18998167379352474,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.82,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.1795968234575443,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.825,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.17226634086744044,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.83,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.1649358582773366,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.835,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.1588271227855834,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.84,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.15027489309712888,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.845,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.144777031154551,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.85,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.1356139279169212,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.855,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.13072693952351863,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.86,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.12034208918753818,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.865,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.11240073304825901,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.87,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.10445937690897984,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.875,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.09773976786805132,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.88,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.09040928527794746,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.885,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.08491142333536958,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.89,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.07819181429444105,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
-      "threshold": 0.895,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.07330482590103848,
-      "fire_recall": 0.9691516709511568,
-      "confusion": [
-        [
-          846,
-          13
-        ],
-        [
-          24,
-          754
-        ]
-      ],
-      "n_samples": 1637
-    },
-    {
       "threshold": 0.9,
-      "val_acc": 0.9773976786805131,
-      "exit_rate": 0.06841783750763591,
-      "fire_recall": 0.9691516709511568,
+      "val_acc": 0.9596823457544288,
+      "exit_rate": 0.13989004276114844,
+      "fire_recall": 0.9318766066838047,
       "confusion": [
         [
           846,
           13
         ],
         [
-          24,
-          754
+          53,
+          725
         ]
       ],
       "n_samples": 1637

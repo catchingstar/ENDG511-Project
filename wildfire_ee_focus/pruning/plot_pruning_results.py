@@ -141,10 +141,28 @@ def _plot_weight_histogram(before_ckpt: Path, after_ckpt: Path, out_dir: Path) -
 
 
 def main() -> None:
+    default_summary = _PKG / "artifacts" / "pruning" / "default" / "summary.json"
+    default_before_ckpt = _PKG / "weights" / "final_ee_model_further.pt"
+    default_after_ckpt = _PKG / "weights" / "final_ee_model_pruned.pt"
     ap = argparse.ArgumentParser(description="Generate pruning diagnostics plots from summary and checkpoints.")
-    ap.add_argument("--summary", type=Path, required=True, help="Path to summary.json from pruning sweep")
-    ap.add_argument("--before-checkpoint", type=Path, required=True, help="Original unpruned checkpoint")
-    ap.add_argument("--after-checkpoint", type=Path, required=True, help="Final pruned checkpoint")
+    ap.add_argument(
+        "--summary",
+        type=Path,
+        default=default_summary,
+        help=f"Path to summary.json from pruning sweep (default: {default_summary})",
+    )
+    ap.add_argument(
+        "--before-checkpoint",
+        type=Path,
+        default=default_before_ckpt,
+        help=f"Original unpruned checkpoint (default: {default_before_ckpt})",
+    )
+    ap.add_argument(
+        "--after-checkpoint",
+        type=Path,
+        default=default_after_ckpt,
+        help=f"Final pruned checkpoint (default: {default_after_ckpt})",
+    )
     ap.add_argument("--out", type=Path, default=None, help="Output dir for figures")
     args = ap.parse_args()
 

@@ -1,4 +1,4 @@
-"""Evaluate baseline GhostNet and save a confusion matrix figure.
+"""Evaluate baseline GhostNet and save confusion matrix + JSON summary.
 
 Uses the same preprocessing as ``train_baseline.py`` (resize + ImageNet normalize).
 
@@ -6,11 +6,13 @@ Example (from ``wildfire_ee_focus``)::
 
     python plot_baseline_confusion.py
     python plot_baseline_confusion.py --split test --out artifacts/confusion_baseline.png
+    python plot_baseline_confusion.py --split test --out-json artifacts/baseline_eval.json
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -49,6 +51,12 @@ def main() -> None:
         type=Path,
         default=_PKG / "artifacts" / "confusion_baseline_further.png",
         help="Output PNG path.",
+    )
+    ap.add_argument(
+        "--out-json",
+        type=Path,
+        default=_PKG / "artifacts" / "baseline_eval.json",
+        help="Output JSON summary (compatible with comparision_plots baseline loader).",
     )
     args = ap.parse_args()
 
@@ -100,10 +108,25 @@ def main() -> None:
     fig.savefig(args.out, dpi=150)
     plt.close(fig)
 
+    summary = {
+        "weights": str(w),
+        "data_root": str(root),
+        "model": "baseline_ghostnet",
+        "splits": {
+            args.split: {
+                "baseline": metrics,
+            }
+        },
+    }
+    args.out_json.parent.mkdir(parents=True, exist_ok=True)
+    with open(args.out_json, "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2)
+
     print(f"data_root={root}")
     print(f"weights={w}")
     print(f"metrics: {metrics}")
     print(f"saved: {args.out.resolve()}")
+    print(f"saved json: {args.out_json.resolve()}")
 
 
 if __name__ == "__main__":

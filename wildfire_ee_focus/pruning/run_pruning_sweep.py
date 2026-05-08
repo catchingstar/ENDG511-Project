@@ -270,7 +270,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="Structured pruning sweep with prune->finetune->eval iterations.")
     ap.add_argument("--data-root", type=str, default=None)
     ap.add_argument("--weights-dir", type=str, default=None)
-    ap.add_argument("--source-weights", type=str, default="final_ee_model.pt")
+    ap.add_argument("--source-weights", type=str, default="final_ee_model_further.pt")
     ap.add_argument("--run-name", type=str, default="default")
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--test-fraction", type=float, default=1.0)

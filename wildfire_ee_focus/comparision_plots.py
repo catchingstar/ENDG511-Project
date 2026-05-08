@@ -6,6 +6,11 @@ Compares:
 - final_ee_model_further
 - final_ee_model_further_deep_recovered
 - final_ee_model_pruned
+
+Figures written include per-metric bar charts, confusion matrices, error breakdowns,
+EE branch triplet, EE vs deep-path paired bars, ``fig_model_checkpoint_size_bars.png``
+(on-disk vs sparsity-adjusted footprint), plus ``model_comparison_summary.{csv,json}``
+and ``report_extras.json``.
 """
 
 from __future__ import annotations
@@ -105,6 +110,17 @@ def _load_baseline(path: Path, split: str) -> dict[str, Any]:
     if "baseline" in split_blob:
         # Explicit split-based baseline report.
         base = split_blob["baseline"]
+    elif isinstance(blob.get("splits"), dict):
+        # Fallback: use the first available split baseline if requested split is missing.
+        base = None
+        for _split_name, _split_blob in blob["splits"].items():
+            if isinstance(_split_blob, dict) and "baseline" in _split_blob:
+                base = _split_blob["baseline"]
+                break
+        if base is None:
+            raise ValueError(
+                f"Baseline file {path} must contain either baseline or splits.{split}.baseline."
+            )
     elif "baseline" in blob:
         # Legacy format.
         base = blob["baseline"]
@@ -193,10 +209,6 @@ def _plot_metric_bars(rows: list[dict[str, Any]], out_dir: Path) -> None:
         ("precision_fire", "Precision (Fire)"),
         ("recall_fire", "Recall (Fire)"),
         ("f1_fire", "F1 (Fire)"),
-        ("specificity_clear", "Specificity (Clear)"),
-        ("balanced_accuracy", "Balanced Accuracy"),
-        ("mcc", "Matthews Corr. Coef."),
-        ("weighted_error_fn5_fp1", "Weighted Error (5*FN + FP)/N"),
     ]
 
     for key, title in metrics:
@@ -204,10 +216,7 @@ def _plot_metric_bars(rows: list[dict[str, Any]], out_dir: Path) -> None:
         mask = ~np.isnan(vals)
         fig, ax = plt.subplots(figsize=(10, 4.8))
         bars = ax.bar(np.array(labels)[mask], vals[mask], color="steelblue")
-        if key == "mcc":
-            ax.set_ylim(-1.0, 1.0)
-        else:
-            ax.set_ylim(0.0, 1.0)
+        ax.set_ylim(0.0, 1.0)
         ax.set_ylabel("Score")
         ax.set_title(f"{title} by model")
         ax.grid(axis="y", alpha=0.25)
@@ -216,23 +225,69 @@ def _plot_metric_bars(rows: list[dict[str, Any]], out_dir: Path) -> None:
         _save_figure(fig, out_dir, f"fig_{key}_bars.png")
 
 
-def _plot_latency_exit_sparsity(rows: list[dict[str, Any]], out_dir: Path) -> None:
+# Preferred checkpoint filenames under ``weights_dir`` (first match wins).
+_CKPT_CANDIDATES: dict[str, list[str]] = {
+    "base_model_further": ["base_model_further.pth", "base_model_further.pt"],
+    "final_ee_model": ["final_ee_model.pt"],
+    "final_ee_model_further": ["final_ee_model_further.pt"],
+    "final_ee_model_further_deep_recovered": [
+        "final_ee_model_deep_recovered_from_further.pt",
+        "final_ee_model_further_deep_recovered.pt",
+    ],
+    "final_ee_model_pruned": ["final_ee_model_pruned.pt"],
+}
+
+
+def _populate_model_size_mb_from_disk(rows: list[dict[str, Any]], weights_dir: Path) -> None:
+    """Fill ``model_size_mb`` from on-disk checkpoint size when missing (NaN)."""
+    if not weights_dir.is_dir():
+        return
+    for r in rows:
+        if not np.isnan(float(r.get("model_size_mb", np.nan))):
+            continue
+        for name in _CKPT_CANDIDATES.get(r["name"], []):
+            p = weights_dir / name
+            if p.is_file():
+                r["model_size_mb"] = float(p.stat().st_size) / (1024.0 * 1024.0)
+                break
+
+
+def _plot_model_checkpoint_size_bars(rows: list[dict[str, Any]], out_dir: Path) -> None:
+    """On-disk checkpoint size vs sparsity-adjusted footprint (pruned model shows lower effective size)."""
     labels = [r["name"] for r in rows]
-    fig, axs = plt.subplots(1, 3, figsize=(15, 4.5))
-    specs = [
-        ("latency_ms", "Latency (ms)", "darkorange"),
-        ("exit_rate", "Early-exit rate", "teal"),
-        ("sparsity_pct", "Sparsity (%)", "purple"),
-    ]
-    for ax, (key, title, color) in zip(axs, specs):
-        vals = np.array([float(r.get(key, np.nan)) for r in rows], dtype=float)
-        mask = ~np.isnan(vals)
-        bars = ax.bar(np.array(labels)[mask], vals[mask], color=color)
-        ax.set_title(title)
-        ax.grid(axis="y", alpha=0.25)
-        for b, v in zip(bars, vals[mask]):
-            ax.text(b.get_x() + b.get_width() / 2.0, v + (0.02 if key == "exit_rate" else 0.2), f"{v:.3f}", ha="center", fontsize=8)
-    _save_figure(fig, out_dir, "fig_latency_exit_sparsity_triptych.png")
+    file_mb = np.array([float(r.get("model_size_mb", np.nan)) for r in rows], dtype=float)
+    sparsity = np.array([float(r.get("sparsity_pct", np.nan)) for r in rows], dtype=float)
+    mask = ~np.isnan(file_mb)
+    if not np.any(mask):
+        return
+    # Effective footprint: same file on disk, but pruned weights are ~p% zeros →
+    # approximate "non-zero parameter mass" as file_mb * (1 - sparsity/100).
+    eff_mb = np.array(
+        [
+            float(fm * (1.0 - sp / 100.0)) if not np.isnan(sp) else float(fm)
+            for fm, sp in zip(file_mb, sparsity)
+        ],
+        dtype=float,
+    )
+    x = np.arange(int(mask.sum()))
+    w = 0.36
+    labs = np.array(labels)[mask]
+    fm = file_mb[mask]
+    em = eff_mb[mask]
+    fig, ax = plt.subplots(figsize=(11, 5.2))
+    ax.bar(x - w / 2.0, fm, width=w, label="On-disk checkpoint (MB)", color="steelblue")
+    ax.bar(x + w / 2.0, em, width=w, label="Est. non-zero footprint (MB)", color="darkseagreen")
+    ax.set_xticks(x, labs, rotation=18, ha="right")
+    ax.set_ylabel("Size (MB)")
+    ax.set_title("Model checkpoint size (pruned: same file size, lower effective weight mass)")
+    ax.grid(axis="y", alpha=0.25)
+    ax.legend(loc="upper right")
+    ymax = float(max(np.nanmax(fm), np.nanmax(em)) * 1.12) if fm.size else 1.0
+    ax.set_ylim(0.0, ymax)
+    for i in range(len(x)):
+        ax.text(x[i] - w / 2.0, fm[i] + 0.05, f"{fm[i]:.2f}", ha="center", fontsize=7)
+        ax.text(x[i] + w / 2.0, em[i] + 0.05, f"{em[i]:.2f}", ha="center", fontsize=7)
+    _save_figure(fig, out_dir, "fig_model_checkpoint_size_bars.png")
 
 
 def _plot_confusion_heatmaps(rows: list[dict[str, Any]], out_dir: Path) -> None:
@@ -259,7 +314,7 @@ def _plot_confusion_heatmaps(rows: list[dict[str, Any]], out_dir: Path) -> None:
         ax.set_yticks([0, 1], labels=["True Clear", "True Fire"])
         for (i, j), v in np.ndenumerate(cm):
             ax.text(j, i, f"{int(v)}", ha="center", va="center", color="white" if v > vmax * 0.5 else "black")
-    fig.colorbar(im, ax=axes, fraction=0.03, pad=0.02)
+    # fig.colorbar(im, ax=axes, fraction=0.03, pad=0.02)
     _save_figure(fig, out_dir, "fig_confusion_matrices.png")
 
 
@@ -281,7 +336,7 @@ def _plot_confusion_heatmaps_normalized(rows: list[dict[str, Any]], out_dir: Pat
         ax.set_yticks([0, 1], labels=["True Clear", "True Fire"])
         for (i, j), v in np.ndenumerate(norm):
             ax.text(j, i, f"{v:.2f}", ha="center", va="center", color="white" if v > 0.6 else "black")
-    fig.colorbar(im, ax=axes, fraction=0.03, pad=0.02, label="Row-normalized rate")
+    # fig.colorbar(im, ax=axes, fraction=0.03, pad=0.02, label="Row-normalized rate")
     _save_figure(fig, out_dir, "fig_confusion_matrices_normalized.png")
 
 
@@ -324,168 +379,6 @@ def _plot_error_counts(rows: list[dict[str, Any]], out_dir: Path) -> None:
     _save_figure(fig, out_dir, "fig_error_count_breakdown.png")
 
 
-def _plot_tradeoff_scatter(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    lat = np.array([float(r.get("latency_ms", np.nan)) for r in rows], dtype=float)
-    rec = np.array([float(r.get("recall_fire", np.nan)) for r in rows], dtype=float)
-    acc = np.array([float(r.get("accuracy", np.nan)) for r in rows], dtype=float)
-    labels = [r["name"] for r in rows]
-    mask = ~(np.isnan(lat) | np.isnan(acc))
-    if not np.any(mask):
-        return
-    fig, ax = plt.subplots(figsize=(8, 6))
-    size = np.where(np.isnan(rec), 90.0, 80.0 + rec * 220.0)
-    sc = ax.scatter(lat[mask], acc[mask], s=size[mask], c=np.where(np.isnan(rec[mask]), 0.0, rec[mask]), cmap="viridis", alpha=0.85)
-    for i, name in enumerate(labels):
-        if mask[i]:
-            ax.annotate(name, (lat[i], acc[i]), xytext=(5, 5), textcoords="offset points", fontsize=8)
-    ax.set_xlabel("Latency (ms)")
-    ax.set_ylabel("Accuracy")
-    ax.set_title("Accuracy-latency trade-off (bubble color/size: recall)")
-    ax.grid(alpha=0.25)
-    fig.colorbar(sc, ax=ax, label="Recall (Fire)")
-    _save_figure(fig, out_dir, "fig_tradeoff_accuracy_latency.png")
-
-
-def _plot_pareto_recall_latency(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    labels = [r["name"] for r in rows]
-    lat = np.array([float(r.get("latency_ms", np.nan)) for r in rows], dtype=float)
-    rec = np.array([float(r.get("recall_fire", np.nan)) for r in rows], dtype=float)
-    mask = ~(np.isnan(lat) | np.isnan(rec))
-    if not np.any(mask):
-        return
-    pts = np.column_stack([lat[mask], rec[mask]])
-    is_pareto = np.ones(len(pts), dtype=bool)
-    for i in range(len(pts)):
-        for j in range(len(pts)):
-            if i == j:
-                continue
-            better_or_equal = (pts[j, 0] <= pts[i, 0]) and (pts[j, 1] >= pts[i, 1])
-            strictly_better = (pts[j, 0] < pts[i, 0]) or (pts[j, 1] > pts[i, 1])
-            if better_or_equal and strictly_better:
-                is_pareto[i] = False
-                break
-    fig, ax = plt.subplots(figsize=(8, 6))
-    ax.scatter(pts[~is_pareto, 0], pts[~is_pareto, 1], s=80, color="lightgray", label="Dominated")
-    ax.scatter(pts[is_pareto, 0], pts[is_pareto, 1], s=120, color="darkgreen", label="Pareto-optimal")
-    for idx, name in enumerate(np.array(labels)[mask]):
-        ax.annotate(name, (pts[idx, 0], pts[idx, 1]), xytext=(5, 5), textcoords="offset points", fontsize=8)
-    ax.set_xlabel("Latency (ms) lower is better")
-    ax.set_ylabel("Recall (Fire) higher is better")
-    ax.set_title("Pareto frontier: recall vs latency")
-    ax.grid(alpha=0.25)
-    ax.legend()
-    _save_figure(fig, out_dir, "fig_pareto_recall_vs_latency.png")
-
-
-def _plot_tau_vs_performance(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    ee_rows = [r for r in rows if r.get("family") == "ee"]
-    if not ee_rows:
-        return
-    tau = np.array([float(r.get("tau", np.nan)) for r in ee_rows], dtype=float)
-    acc = np.array([float(r.get("accuracy", np.nan)) for r in ee_rows], dtype=float)
-    exr = np.array([float(r.get("exit_rate", np.nan)) for r in ee_rows], dtype=float)
-    names = [r["name"] for r in ee_rows]
-    mask = ~(np.isnan(tau) | np.isnan(acc) | np.isnan(exr))
-    if not np.any(mask):
-        return
-    fig, ax1 = plt.subplots(figsize=(8.5, 5.5))
-    ax2 = ax1.twinx()
-    ax1.plot(tau[mask], acc[mask], marker="o", color="navy", label="Accuracy")
-    ax2.plot(tau[mask], exr[mask], marker="s", color="teal", label="Exit rate")
-    for i, name in enumerate(np.array(names)[mask]):
-        ax1.annotate(name, (tau[mask][i], acc[mask][i]), xytext=(5, 5), textcoords="offset points", fontsize=8)
-    ax1.set_xlabel("Tau / routing threshold")
-    ax1.set_ylabel("Accuracy", color="navy")
-    ax2.set_ylabel("Exit rate", color="teal")
-    ax1.set_title("Threshold relationship: accuracy vs early-exit rate")
-    ax1.grid(alpha=0.25)
-    _save_figure(fig, out_dir, "fig_tau_vs_accuracy_exit_rate.png")
-
-
-def _plot_radar(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    metrics = ["accuracy", "precision_fire", "recall_fire", "f1_fire", "specificity_clear", "balanced_accuracy"]
-    valid_rows = []
-    for r in rows:
-        v = np.array([float(r.get(m, np.nan)) for m in metrics], dtype=float)
-        if np.any(np.isnan(v)):
-            continue
-        valid_rows.append((r["name"], v))
-    if not valid_rows:
-        return
-    theta = np.linspace(0, 2 * np.pi, len(metrics), endpoint=False)
-    theta = np.concatenate([theta, theta[:1]])
-    fig, ax = plt.subplots(figsize=(7, 7), subplot_kw={"projection": "polar"})
-    for name, vals in valid_rows:
-        vals = np.concatenate([vals, vals[:1]])
-        ax.plot(theta, vals, linewidth=2, label=name)
-        ax.fill(theta, vals, alpha=0.08)
-    ax.set_xticks(theta[:-1], ["Acc", "Prec", "Rec", "F1", "Spec", "BalAcc"])
-    ax.set_ylim(0.0, 1.0)
-    ax.set_title("Classification quality profile")
-    ax.legend(loc="upper right", bbox_to_anchor=(1.35, 1.15), fontsize=8)
-    _save_figure(fig, out_dir, "fig_quality_radar.png")
-
-
-def _plot_delta_vs_baseline(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    baseline = next((r for r in rows if r["name"] == "base_model_further"), None)
-    if baseline is None:
-        return
-    labels = [r["name"] for r in rows if r["name"] != "base_model_further"]
-    ref_acc = float(baseline.get("accuracy", np.nan))
-    ref_f1 = float(baseline.get("f1_fire", np.nan))
-    ref_rec = float(baseline.get("recall_fire", np.nan))
-    d_acc, d_f1, d_rec = [], [], []
-    for r in rows:
-        if r["name"] == "base_model_further":
-            continue
-        d_acc.append(float(r.get("accuracy", np.nan)) - ref_acc)
-        d_f1.append(float(r.get("f1_fire", np.nan)) - ref_f1)
-        d_rec.append(float(r.get("recall_fire", np.nan)) - ref_rec)
-    x = np.arange(len(labels))
-    w = 0.25
-    fig, ax = plt.subplots(figsize=(11, 5))
-    ax.bar(x - w, d_acc, width=w, label="Delta Accuracy", color="royalblue")
-    ax.bar(x, d_f1, width=w, label="Delta F1 (Fire)", color="darkorange")
-    ax.bar(x + w, d_rec, width=w, label="Delta Recall (Fire)", color="seagreen")
-    ax.axhline(0.0, color="black", linewidth=1)
-    ax.set_xticks(x, labels, rotation=15, ha="right")
-    ax.set_ylabel("Improvement vs baseline")
-    ax.set_title("Metric deltas vs base_model_further")
-    ax.grid(axis="y", alpha=0.25)
-    ax.legend()
-    _save_figure(fig, out_dir, "fig_delta_vs_baseline.png")
-
-
-def _plot_overall_rank_score(rows: list[dict[str, Any]], out_dir: Path) -> None:
-    names, scores = [], []
-    for r in rows:
-        acc = float(r.get("accuracy", np.nan))
-        f1 = float(r.get("f1_fire", np.nan))
-        rec = float(r.get("recall_fire", np.nan))
-        lat = float(r.get("latency_ms", np.nan))
-        components = [c for c in (acc, f1, rec) if not np.isnan(c)]
-        if not components:
-            continue
-        quality = float(np.mean(components))
-        penalty = 0.0 if np.isnan(lat) else min(lat / 100.0, 0.3)
-        score = quality - 0.15 * penalty
-        names.append(r["name"])
-        scores.append(score)
-    if not scores:
-        return
-    order = np.argsort(scores)[::-1]
-    names = [names[i] for i in order]
-    scores = [scores[i] for i in order]
-    fig, ax = plt.subplots(figsize=(10, 5))
-    bars = ax.bar(names, scores, color="slateblue")
-    ax.set_ylabel("Composite score")
-    ax.set_title("Overall ranking (quality with latency penalty)")
-    ax.grid(axis="y", alpha=0.25)
-    for b, s in zip(bars, scores):
-        ax.text(b.get_x() + b.get_width() / 2.0, s + 0.005, f"{s:.3f}", ha="center", fontsize=8)
-    _save_figure(fig, out_dir, "fig_overall_ranking_score.png")
-
-
 def _plot_ee_branch_accuracy(rows: list[dict[str, Any]], out_dir: Path) -> None:
     ee_rows = [r for r in rows if r.get("family") == "ee"]
     if not ee_rows:
@@ -507,6 +400,41 @@ def _plot_ee_branch_accuracy(rows: list[dict[str, Any]], out_dir: Path) -> None:
     ax.grid(axis="y", alpha=0.25)
     ax.legend()
     _save_figure(fig, out_dir, "fig_ee_branch_accuracy_triplet.png")
+
+
+def _plot_ee_branch_vs_deep_path_accuracy(rows: list[dict[str, Any]], out_dir: Path) -> None:
+    """Per-model EE Stage-1 (glance-only) vs deep Stage-2 (final-only) validation accuracy."""
+    ee_rows = [r for r in rows if r.get("family") == "ee"]
+    if not ee_rows:
+        return
+    labels: list[str] = []
+    ee_acc: list[float] = []
+    deep_acc: list[float] = []
+    for r in ee_rows:
+        g = float(r.get("glance_only_val_acc", np.nan))
+        f = float(r.get("final_only_val_acc", np.nan))
+        if np.isnan(g) or np.isnan(f):
+            continue
+        labels.append(str(r["name"]))
+        ee_acc.append(g)
+        deep_acc.append(f)
+    if not labels:
+        return
+    x = np.arange(len(labels))
+    w = 0.36
+    fig, ax = plt.subplots(figsize=(10.5, 5.0))
+    ax.bar(x - w / 2.0, ee_acc, width=w, label="EE branch (glance-only)", color="gray")
+    ax.bar(x + w / 2.0, deep_acc, width=w, label="Deep path (final-only)", color="dodgerblue")
+    ax.set_xticks(x, labels, rotation=18, ha="right")
+    ax.set_ylim(0.0, 1.0)
+    ax.set_ylabel("Accuracy")
+    ax.set_title("EE branch vs deep path accuracy (same checkpoint, ablated routing)")
+    ax.grid(axis="y", alpha=0.25)
+    ax.legend(loc="lower right")
+    for i in range(len(x)):
+        ax.text(x[i] - w / 2.0, ee_acc[i] + 0.015, f"{ee_acc[i]:.3f}", ha="center", fontsize=7)
+        ax.text(x[i] + w / 2.0, deep_acc[i] + 0.015, f"{deep_acc[i]:.3f}", ha="center", fontsize=7)
+    _save_figure(fig, out_dir, "fig_ee_branch_vs_deep_path_accuracy.png")
 
 
 def _maybe_float(x: Any) -> float | None:
@@ -664,8 +592,8 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument(
         "--baseline-json",
         type=Path,
-        default=_PKG / "artifacts" / "report" / "figures" / "summary_metrics.json",
-        help="Baseline metrics JSON containing baseline confusion/accuracy.",
+        default=_PKG / "artifacts" / "baseline_eval.json",
+        help="Baseline eval JSON (from plot_baseline_confusion.py).",
     )
     ap.add_argument(
         "--ee-json",
@@ -680,7 +608,7 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument(
         "--ee-deep-recovered-json",
         type=Path,
-        default=_PKG / "artifacts" / "ee_model_eval_deep_recovered_3.json",
+        default=_PKG / "artifacts" / "ee_model_eval_deep_recovered.json",
     )
     ap.add_argument(
         "--pruned-selection-json",
@@ -692,6 +620,12 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         default=_PKG / "artifacts" / "final_figures",
         help="Output directory for final-report figures.",
+    )
+    ap.add_argument(
+        "--weights-dir",
+        type=Path,
+        default=_PKG / "weights",
+        help="Directory containing .pt/.pth checkpoints (used to fill model_size_mb and size plot).",
     )
     return ap.parse_args()
 
@@ -709,26 +643,40 @@ def main() -> None:
         ee_deep_recovered_json=args.ee_deep_recovered_json.resolve(),
         pruned_selection_json=args.pruned_selection_json.resolve(),
     )
+    _populate_model_size_mb_from_disk(rows, args.weights_dir.resolve())
 
     _write_table(rows, out_dir)
     _plot_metric_bars(rows, out_dir)
-    _plot_latency_exit_sparsity(rows, out_dir)
+    _plot_model_checkpoint_size_bars(rows, out_dir)
     _plot_confusion_heatmaps(rows, out_dir)
     _plot_confusion_heatmaps_normalized(rows, out_dir)
     _plot_error_rate_breakdown(rows, out_dir)
     _plot_error_counts(rows, out_dir)
-    _plot_tradeoff_scatter(rows, out_dir)
-    _plot_pareto_recall_latency(rows, out_dir)
-    _plot_tau_vs_performance(rows, out_dir)
-    _plot_radar(rows, out_dir)
-    _plot_delta_vs_baseline(rows, out_dir)
-    _plot_overall_rank_score(rows, out_dir)
     _plot_ee_branch_accuracy(rows, out_dir)
+    _plot_ee_branch_vs_deep_path_accuracy(rows, out_dir)
     _write_report_extras(rows, split=args.split, out_dir=out_dir)
 
+    figure_names = [
+        "fig_accuracy_bars.png",
+        "fig_precision_clear_bars.png",
+        "fig_recall_clear_bars.png",
+        "fig_f1_clear_bars.png",
+        "fig_precision_fire_bars.png",
+        "fig_recall_fire_bars.png",
+        "fig_f1_fire_bars.png",
+        "fig_model_checkpoint_size_bars.png",
+        "fig_confusion_matrices.png",
+        "fig_confusion_matrices_normalized.png",
+        "fig_error_rate_breakdown.png",
+        "fig_error_count_breakdown.png",
+        "fig_ee_branch_accuracy_triplet.png",
+        "fig_ee_branch_vs_deep_path_accuracy.png",
+    ]
     print(f"Saved final comparison figures to: {out_dir}")
-    for p in sorted(out_dir.glob("*.png")):
-        print(f" - {p.name}")
+    for name in figure_names:
+        p = out_dir / name
+        if p.is_file():
+            print(f" - {name}")
     print("Saved summary files:")
     print(f" - {(out_dir / 'model_comparison_summary.csv').name}")
     print(f" - {(out_dir / 'model_comparison_summary.json').name}")

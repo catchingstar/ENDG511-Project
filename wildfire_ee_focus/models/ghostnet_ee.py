@@ -298,10 +298,40 @@ def move_parts_to_device(parts, device):
 def _main() -> None:
     device = torch.device("cpu")
     m = build_standard_ghostnet(num_classes=2).to(device).eval()
+
     x = torch.randn(1, 3, 224, 224, device=device)
+
+    feature_shapes: list[tuple[str, tuple[int, ...] | list[tuple[int, ...]]]] = []
+    hooks: list[torch.utils.hooks.RemovableHandle] = []
+
+    def _shape_of(out):
+        if isinstance(out, torch.Tensor):
+            return tuple(out.shape)
+        if isinstance(out, (list, tuple)):
+            return [tuple(t.shape) for t in out if isinstance(t, torch.Tensor)]
+        return ()
+
+    def _make_hook(name: str):
+        def _hook(_module, _inp, out):
+            shape = _shape_of(out)
+            if shape:
+                feature_shapes.append((name, shape))
+
+        return _hook
+
+    for layer_name, layer in m.named_modules():
+        if layer_name:
+            hooks.append(layer.register_forward_hook(_make_hook(layer_name)))
+
     with torch.no_grad():
         y = m(x)
+    for h in hooks:
+        h.remove()
+
     print("baseline logits shape:", tuple(y.shape))
+    print("baseline feature sizes by layer:")
+    for layer_name, shape in feature_shapes:
+        print(f"  {layer_name}: {shape}")
 
     parts = build_active_ghost_net_parts(num_classes=2)
     move_parts_to_device(parts, device)

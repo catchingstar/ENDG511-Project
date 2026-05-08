@@ -120,7 +120,7 @@ def _parse_thresholds(start: float, stop: float, step: float) -> list[float]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Calibrated EE threshold sweep.")
-    ap.add_argument("--weights", type=Path, default=_PKG / "weights" / "final_ee_model_deep_recovered.pt")
+    ap.add_argument("--weights", type=Path, default=_PKG / "weights" / "final_ee_model_further.pt")
     ap.add_argument("--data-root", type=Path, default=None)
     ap.add_argument("--split", choices=("val", "test"), default="test")
     ap.add_argument("--batch-size", type=int, default=32)
@@ -130,8 +130,8 @@ def main() -> None:
     ap.add_argument("--tau-step", type=float, default=0.005, help="Use 0.005 or 0.01.")
     ap.add_argument("--temp", type=float, default=None)
     ap.add_argument("--pclear-shift", type=float, default=None)
-    ap.add_argument("--out-json", type=Path, default=_PKG / "artifacts" / "ee_threshold_sweep_recovered.json")
-    ap.add_argument("--out-png", type=Path, default=_PKG / "artifacts" / "ee_threshold_sweep_recovered.png")
+    ap.add_argument("--out-json", type=Path, default=_PKG / "artifacts" / "ee_threshold_sweep_calibrated.json")
+    ap.add_argument("--out-png", type=Path, default=_PKG / "artifacts" / "ee_threshold_sweep_calibrated.png")
     args = ap.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -191,7 +191,7 @@ def main() -> None:
     axes[2].grid(alpha=0.3)
 
     fig.suptitle(
-        f"Calibrated EE threshold sweep ({args.split}) | temp={temp:.3f} shift={pclear_shift:+.4f}",
+        f"EE threshold sweep ({args.split}) | temp={temp:.3f} shift={pclear_shift:+.4f}",
         fontsize=11,
     )
     fig.tight_layout()

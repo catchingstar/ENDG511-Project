@@ -1,0 +1,24 @@
+{
+  "weights": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\weights\\base_model_further.pth",
+  "data_root": "C:\\Users\\User\\Documents\\IoT course\\IoT project\\ENDG511 Project\\wildfire_ee_focus\\data\\the_wildfire_dataset_2n_version_244",
+  "model": "baseline_ghostnet",
+  "splits": {
+    "val": {
+      "baseline": {
+        "val_loss": 0.08681656518142125,
+        "val_acc": 0.9680851063829787,
+        "confusion": [
+          [
+            830,
+            11
+          ],
+          [
+            40,
+            717
+          ]
+        ],
+        "n_samples": 1598
+      }
+    }
+  }
+}

@@ -317,6 +317,7 @@ def plot_stage1_separation_settings(root: Path, out: Path) -> None:
     p = root / "stage1_separation_settings" / "_summary" / "summary.json"
     data = _load_json(p)
     runs = data.get("runs") or []
+    runs = runs[:2]
     if not runs:
         return
 
@@ -331,12 +332,12 @@ def plot_stage1_separation_settings(root: Path, out: Path) -> None:
     fig, ax1 = plt.subplots(figsize=(9, 4.6))
     ax1.bar(x - w / 2, clear_rate, width=w, label="Clear stable exit (p_fire<=0.40)")
     ax1.bar(x + w / 2, fire_rate, width=w, label="Fire stable deep (p_fire>=0.60)")
-    ax1.plot(x, ambiguous, color="tab:gray", marker="o", linewidth=2, label="Ambiguous band rate")
+    # ax1.plot(x, ambiguous, color="tab:gray", marker="o", linewidth=2, label="Ambiguous band rate")
     ax1.set_ylabel("Rate")
     ax1.set_ylim(0.0, 1.0)
     ax1.set_xticks(x)
     ax1.set_xticklabels(labels, rotation=15, ha="right")
-    ax1.set_title("Stage-1 separation settings: stable-band occupancy vs routed accuracy")
+    ax1.set_title("Stage-1 separation settings: baseline vs strong separation")
     ax1.grid(True, axis="y", alpha=0.3)
 
     ax2 = ax1.twinx()
@@ -346,7 +347,7 @@ def plot_stage1_separation_settings(root: Path, out: Path) -> None:
         color="tab:red",
         marker="s",
         linewidth=2,
-        label="Band-routed val acc",
+        label="routed val acc",
     )
     ax2.set_ylabel("Accuracy", color="tab:red")
     ax2.set_ylim(0.0, 1.0)
@@ -566,10 +567,10 @@ def main():
     # plot_saliency_alpha_grid(root, out)
     # plot_threshold_tradeoff(root, out)
     # plot_memory_stacked(root, out)
-    # plot_stage1_separation_settings(root, out)
+    plot_stage1_separation_settings(root, out)
     # plot_crop_policy_inference(root, out)
-    plot_unfreeze_blocks_ablation(root, out)
-    plot_ee_extra_block_ablation(root, out)
+    # plot_unfreeze_blocks_ablation(root, out)
+    # plot_ee_extra_block_ablation(root, out)
     print("Figures written to", out)
 
 

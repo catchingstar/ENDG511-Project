@@ -489,7 +489,20 @@ def main(
                             alpha=bbox_ema_alpha,
                         )
                         bbox_ema = (y1, x1, y2, x2)
-                        crop = input_tensor[:, :, y1:y2, x1:x2]
+                        # Build deep input from the original-frame ROI, then resize to model input.
+                        fh, fw = frame.shape[:2]
+                        sx = float(fw) / float(max(1, input_size))
+                        sy = float(fh) / float(max(1, input_size))
+                        ox1 = max(0, min(fw - 1, int(round(x1 * sx))))
+                        oy1 = max(0, min(fh - 1, int(round(y1 * sy))))
+                        ox2 = max(ox1 + 1, min(fw, int(round(x2 * sx))))
+                        oy2 = max(oy1 + 1, min(fh, int(round(y2 * sy))))
+                        roi_bgr = frame[oy1:oy2, ox1:ox2]
+                        if roi_bgr.size > 0:
+                            crop = _preprocess_frame(roi_bgr, transform).unsqueeze(0).to(device)
+                        else:
+                            # Fallback safety: should be rare with clamped ROI bounds.
+                            crop = input_tensor[:, :, y1:y2, x1:x2]
                         cache_crop_bbox = [int(x1), int(y1), int(x2), int(y2)]
                     else:
                         bbox_ema = None
@@ -834,7 +847,7 @@ def main(
 
 
 if __name__ == "__main__":
-    video = 4
+    video = 3
 
     if video == 1: #Fire in the hills example
         main(video_path=r"wildfire_ee_focus/YTDown.com_YouTube_4K-Sand-Fire-Footage-7-24-2016-Fair-Oaks_Media_2KWFldkv4AE_001_1080p.mp4")
